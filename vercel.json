@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo skip-install",
+  "buildCommand": "if [ -d _flutter ]; then (cd _flutter && git pull); else git clone https://github.com/flutter/flutter.git --depth 1 -b stable _flutter; fi && _flutter/bin/flutter build web --release",
+  "outputDirectory": "build/web"
+}
