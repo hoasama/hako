@@ -1,0 +1,23 @@
+name: hako_app
+description: "Hako — Bảo tàng trong túi (MVP bước 1: đi phòng)"
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.4.1
+  go_router: ^14.6.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/galleries/index.json
+    - assets/galleries/ancient-egypt.json
+    - assets/galleries/louvre.json

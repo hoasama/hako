@@ -1,0 +1,54 @@
+{
+  "galleries": [
+    {
+      "id": "ancient-egypt",
+      "title_vi": "Ai Cập cổ đại",
+      "title_en": "Ancient Egypt",
+      "subtitle_vi": "Bùa chú, trang sức và âm nhạc bên sông Nile",
+      "cover": "https://images.metmuseum.org/CRDImages/eg/web-large/DP116097.jpg",
+      "count": 12,
+      "asset": "assets/galleries/ancient-egypt.json",
+      "locked": false
+    },
+    {
+      "id": "louvre",
+      "title_vi": "Kiệt tác bảo tàng Louvre",
+      "title_en": "Louvre Masterpieces",
+      "subtitle_vi": "Mona Lisa, Vệ Nữ Milo và những báu vật Paris",
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "count": 12,
+      "asset": "assets/galleries/louvre.json",
+      "locked": false
+    },
+    {
+      "id": "east-asian-ceramics",
+      "title_vi": "Gốm sứ Á Đông",
+      "title_en": "East Asian Ceramics",
+      "subtitle_vi": "Men ngọc, sứ trắng xanh qua các triều đại",
+      "cover": "",
+      "count": 0,
+      "asset": "",
+      "locked": true
+    },
+    {
+      "id": "impressionism",
+      "title_vi": "Trường phái Ấn tượng",
+      "title_en": "Impressionism",
+      "subtitle_vi": "Ánh sáng và khoảnh khắc của Monet, Degas…",
+      "cover": "",
+      "count": 0,
+      "asset": "",
+      "locked": true
+    },
+    {
+      "id": "medieval-arms",
+      "title_vi": "Vũ khí trung cổ",
+      "title_en": "Medieval Arms & Armor",
+      "subtitle_vi": "Giáp sắt, kiếm và nghệ thuật chiến trận",
+      "cover": "",
+      "count": 0,
+      "asset": "",
+      "locked": true
+    }
+  ]
+}
