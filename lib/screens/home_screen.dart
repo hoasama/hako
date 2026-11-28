@@ -80,8 +80,8 @@ class _Header extends StatelessWidget {
       bottom: false,
       child: Padding(
         padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          const Row(children: [
+        child: const Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          Row(children: [
             Icon(Icons.museum, color: accent, size: 28),
             SizedBox(width: 10),
             Expanded(
@@ -89,8 +89,8 @@ class _Header extends StatelessWidget {
                   style: TextStyle(color: ink, fontSize: 28, fontWeight: FontWeight.w600)),
             ),
           ]),
-          const SizedBox(height: 4),
-          const Text('Chọn một phòng để bắt đầu dạo',
+          SizedBox(height: 4),
+          Text('Chọn một phòng để bắt đầu dạo',
               style: TextStyle(color: muted, fontSize: 14)),
         ]),
       ),

@@ -34,6 +34,10 @@ class _MainShellState extends State<MainShell> {
 
   @override
   Widget build(BuildContext context) {
+    // iOS 26 PWA standalone báo 0 qua MediaQuery.viewPadding → đọc thẳng từ View (đúng 34px)
+    // để pill nằm TRÊN thanh home-indicator, không bị nó che icon.
+    final view = View.of(context);
+    final safeBottom = view.viewPadding.bottom / view.devicePixelRatio;
     return Scaffold(
       extendBody: true, // nội dung cuộn xuống dưới pill nổi → không còn dải nền đặc chiếm chỗ
       body: NotificationListener<UserScrollNotification>(
@@ -46,9 +50,8 @@ class _MainShellState extends State<MainShell> {
       ),
       // pill nổi nhỏ gọn, sát đáy kiểu Instagram
       bottomNavigationBar: Padding(
-          // chừa đáy tối đa ~16px (không dùng full safe-area/thanh Safari) để pill gần mép dưới
-          padding: EdgeInsets.only(
-              bottom: MediaQuery.viewPaddingOf(context).bottom.clamp(8.0, 16.0)),
+          // chừa đủ vùng home-indicator (34px standalone) để pill không bị che; tab thường ~8px
+          padding: EdgeInsets.only(bottom: safeBottom < 8 ? 8 : safeBottom),
           // Row căn giữa ngang mà KHÔNG giãn dọc (Center sẽ lấp hết chiều cao, đẩy body ra)
           child: AnimatedScale(
             scale: _barShown ? 1.0 : 0.85, // cuộn xuống thu nhỏ, cuộn lên to lại (không ẩn hẳn)
