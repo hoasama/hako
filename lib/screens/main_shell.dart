@@ -70,8 +70,8 @@ class _MainShellState extends State<MainShell> {
       ),
       // pill nổi nhỏ gọn, sát đáy kiểu Instagram
       bottomNavigationBar: Padding(
-          // chừa đủ vùng home-indicator (34px standalone) để pill không bị che; tab thường ~8px
-          padding: EdgeInsets.only(bottom: safeBottom < 8 ? 8 : safeBottom),
+          // pill gần mép dưới kiểu Instagram: icon ở giữa 56px vẫn cách đáy ~44px nên không bị home-indicator che
+          padding: EdgeInsets.only(bottom: safeBottom > 0 ? 16 : 8),
           // Row căn giữa ngang mà KHÔNG giãn dọc (Center sẽ lấp hết chiều cao, đẩy body ra)
           child: AnimatedScale(
             scale: _barShown ? 1.0 : 0.85, // cuộn xuống thu nhỏ, cuộn lên to lại (không ẩn hẳn)
