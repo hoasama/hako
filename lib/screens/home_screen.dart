@@ -81,11 +81,14 @@ class _Header extends StatelessWidget {
       child: Padding(
         padding: const EdgeInsets.fromLTRB(20, 24, 20, 16),
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Text('HAKO', style: TextStyle(
-              color: accent, fontSize: 14, letterSpacing: 6, fontWeight: FontWeight.w600)),
-          const SizedBox(height: 6),
-          const Text('Bảo tàng trong túi',
-              style: TextStyle(color: ink, fontSize: 28, fontWeight: FontWeight.w600)),
+          const Row(children: [
+            Icon(Icons.museum, color: accent, size: 28),
+            SizedBox(width: 10),
+            Expanded(
+              child: Text('Bảo tàng trong túi',
+                  style: TextStyle(color: ink, fontSize: 28, fontWeight: FontWeight.w600)),
+            ),
+          ]),
           const SizedBox(height: 4),
           const Text('Chọn một phòng để bắt đầu dạo',
               style: TextStyle(color: muted, fontSize: 14)),
