@@ -32,6 +32,26 @@ class _MainShellState extends State<MainShell> {
     return false;
   }
 
+  // 1 nút trong pill tự dựng (thay NavigationBar để không dính SafeArea của PWA).
+  Widget _navIcon(IconData icon, IconData selIcon, int i) {
+    final sel = _i == i;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => _select(i),
+      child: Container(
+        width: 48,
+        height: 34,
+        alignment: Alignment.center,
+        decoration: sel
+            ? BoxDecoration(
+                color: accent.withValues(alpha: 0.22),
+                borderRadius: BorderRadius.circular(17))
+            : null,
+        child: Icon(sel ? selIcon : icon, color: ink, size: 24),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     // iOS 26 PWA standalone báo 0 qua MediaQuery.viewPadding → đọc thẳng từ View (đúng 34px)
@@ -63,45 +83,29 @@ class _MainShellState extends State<MainShell> {
             children: [
               SizedBox(
                 width: 250,
-                height: 56, // khóa cứng: PWA standalone không cộng safe-area làm pill phình cao
+                height: 56, // pill tự dựng, cao cố định — không dùng NavigationBar nên không dính safe-area PWA
                 child: DecoratedBox(
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(28),
-                  border: Border.all(color: line),
-                  boxShadow: const [
-                    BoxShadow(color: Colors.black38, blurRadius: 20, offset: Offset(0, 6)),
-                  ],
-                ),
-                child: ClipRRect(
-                  borderRadius: BorderRadius.circular(28),
-                  // NavigationBar tự cộng safe-area đáy vào chiều cao → bỏ đi để pill đúng 56px
-                  child: MediaQuery.removePadding(
-                    context: context,
-                    removeBottom: true,
-                    child: NavigationBar(
-                    backgroundColor: card,
-                    elevation: 0,
-                    height: 56,
-                    labelBehavior: NavigationDestinationLabelBehavior.alwaysHide,
-                    indicatorColor: accent.withValues(alpha: 0.22),
-                    selectedIndex: _i,
-                    onDestinationSelected: _select,
-                    destinations: const [
-                  NavigationDestination(
-                      icon: Icon(Icons.museum_outlined),
-                      selectedIcon: Icon(Icons.museum),
-                      label: 'Phòng'),
-                  NavigationDestination(icon: Icon(Icons.search), label: 'Tìm'),
-                      NavigationDestination(
-                          icon: Icon(Icons.favorite_border),
-                          selectedIcon: Icon(Icons.favorite),
-                          label: 'Đã thích'),
+                  decoration: BoxDecoration(
+                    color: card,
+                    borderRadius: BorderRadius.circular(28),
+                    border: Border.all(color: line),
+                    boxShadow: const [
+                      BoxShadow(color: Colors.black38, blurRadius: 20, offset: Offset(0, 6)),
                     ],
                   ),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(28),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                      children: [
+                        _navIcon(Icons.museum_outlined, Icons.museum, 0),
+                        _navIcon(Icons.search, Icons.search, 1),
+                        _navIcon(Icons.favorite_border, Icons.favorite, 2),
+                      ],
+                    ),
                   ),
                 ),
               ),
-            ),
             ],
           ),
           ),
