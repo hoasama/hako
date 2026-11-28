@@ -1,4 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- ảnh hiện vật, ảnh 360° và video YouTube đều tải từ mạng; debug/profile có sẵn, release thì cần khai báo ở đây -->
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="hako_app"
         android:name="${applicationName}"

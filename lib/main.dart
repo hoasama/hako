@@ -1,19 +1,35 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
-import 'screens/home_screen.dart';
+import 'data/prefs.dart';
+import 'screens/main_shell.dart';
 import 'screens/gallery_screen.dart';
 import 'theme.dart';
 
-void main() => runApp(const HakoApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Prefs.init();
+  // status bar trong suốt + nội dung vẽ tràn lên trên (edge-to-edge), SafeArea lo phần chữ
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
+  SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    statusBarIconBrightness: Brightness.light,
+    statusBarBrightness: Brightness.dark,
+    systemNavigationBarColor: Colors.transparent,
+  ));
+  runApp(const HakoApp());
+}
 
 final _router = GoRouter(
   routes: [
-    GoRoute(path: '/', builder: (_, __) => const HomeScreen()),
+    GoRoute(path: '/', builder: (_, __) => const MainShell()),
     GoRoute(
       path: '/gallery/:id',
-      builder: (_, state) =>
-          GalleryScreen(galleryId: state.pathParameters['id']!),
+      builder: (_, state) => GalleryScreen(
+        galleryId: state.pathParameters['id']!,
+        initialPage: int.tryParse(state.uri.queryParameters['page'] ?? ''),
+      ),
     ),
   ],
 );

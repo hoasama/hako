@@ -3,19 +3,204 @@
   "title_vi": "Kiệt tác bảo tàng Louvre",
   "title_en": "Louvre Masterpieces",
   "source": "Wikimedia Commons · Phạm vi công cộng",
-  "intro_vi": "Louvre ở Paris là bảo tàng được ghé thăm nhiều nhất thế giới. Gian phòng này gom lại mười hai tác phẩm trứ danh nhất — từ nụ cười bí ẩn của nàng Mona Lisa đến những bức tượng Hy Lạp hai nghìn năm tuổi — để bạn dạo qua chỉ bằng vài cú vuốt.",
+  "intro_vi": "Louvre ở Paris là bảo tàng được ghé thăm nhiều nhất thế giới. Gian phòng này gom lại hai mươi bốn tác phẩm trứ danh nhất — từ nụ cười bí ẩn của nàng Mona Lisa đến những bức tượng Hy Lạp hai nghìn năm tuổi — để bạn dạo qua chỉ bằng vài cú vuốt.",
+  "panorama": {
+    "title_vi": "Sân Napoléon · Kim tự tháp Louvre",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Louvre_panosphere_20200303.jpg/3840px-Louvre_panosphere_20200303.jpg",
+    "credit": "Ảnh: Daniel Kraft · CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0) · Wikimedia Commons"
+  },
   "items": [
-    {"title_vi": "Nàng Mona Lisa (La Joconde)", "meta": "Leonardo da Vinci · sơn dầu trên gỗ dương · ~1503–1519", "desc": "Bức chân dung nổi tiếng nhất hành tinh. Nụ cười mơ hồ và ánh mắt như dõi theo người xem khiến nó thành biểu tượng của cả Louvre. Kỹ thuật \"sfumato\" làm đường nét tan vào nhau như sương khói.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg", "url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Nữ thần Tự do dẫn dắt nhân dân", "meta": "Eugène Delacroix · sơn dầu · 1830", "desc": "Hình tượng nàng Marianne tay cầm cờ ba sắc, dẫn đoàn người vượt qua chướng ngại trong cuộc Cách mạng Tháng Bảy. Bức tranh trở thành biểu tượng của tự do và tinh thần Pháp — từng in trên tờ 100 franc.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg/1920px-Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg", "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Chiếc bè của chiến thuyền Méduse", "meta": "Théodore Géricault · sơn dầu · 1818–1819", "desc": "Dựa trên vụ đắm tàu có thật: những người sống sót lênh đênh trên chiếc bè tạm bợ, giành giật sự sống. Khoảnh khắc họ thấy bóng tàu cứu phía chân trời được vẽ với kịch tính nghẹt thở — tuyên ngôn của hội họa Lãng mạn.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1920px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg", "url": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Lễ đăng quang của Napoléon", "meta": "Jacques-Louis David · sơn dầu · 1805–1807", "desc": "Tấm toan khổng lồ dài gần 10 mét ghi lại lễ đăng quang năm 1804. Napoléon tự tay đội vương miện cho hoàng hậu Joséphine thay vì để Giáo hoàng làm — một tuyên bố quyền lực. Hơn 150 nhân vật được vẽ sống động như ảnh chụp.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg/1920px-Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg", "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Tiệc cưới ở Cana", "meta": "Paolo Veronese · sơn dầu · 1563", "desc": "Bức tranh LỚN NHẤT trong Louvre — hơn 67 mét vuông, treo đối diện ngay nàng Mona Lisa. Vẽ phép lạ Chúa biến nước thành rượu, nhưng Veronese đặt vào khung cảnh tiệc tùng Venice xa hoa với hơn trăm thực khách.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Paolo_Veronese_008.jpg/1920px-Paolo_Veronese_008.jpg", "url": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Người thợ đăng ten", "meta": "Johannes Vermeer · sơn dầu · ~1669–1671", "desc": "Một trong những bức nhỏ nhất của Vermeer nhưng tinh tế bậc nhất. Cô gái cúi đầu chăm chú đan ren, ánh sáng dịu rọi lên từng sợi chỉ. Một khoảnh khắc đời thường yên tĩnh được nâng lên thành thơ.", "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg", "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Đức Mẹ, Chúa Hài đồng và Thánh Anne", "meta": "Leonardo da Vinci · sơn dầu trên gỗ · ~1503–1519", "desc": "Ba thế hệ trong một bố cục hình tháp mềm mại: Thánh Anne, Đức Mẹ Maria và Chúa Hài đồng đang với tay ôm một con cừu. Leonardo chau chuốt bức này suốt những năm cuối đời mà vẫn xem là chưa hoàn tất.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg/1920px-Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg", "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Thần Vệ Nữ thành Milo", "meta": "Hy Lạp cổ · đá cẩm thạch · ~130–100 TCN", "desc": "Bức tượng nữ thần tình yêu Aphrodite tìm thấy trên đảo Milos năm 1820, nay mất cả hai cánh tay. Chính sự khuyết thiếu bí ẩn ấy lại khiến nàng thành một trong những tác phẩm điêu khắc được chiêm ngưỡng nhiều nhất thế giới.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Venus_de_Milo_Louvre_Ma399_n4.jpg/1920px-Venus_de_Milo_Louvre_Ma399_n4.jpg", "url": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Nữ thần Chiến thắng thành Samothrace", "meta": "Hy Lạp hóa · đá cẩm thạch · ~190 TCN", "desc": "Nữ thần Nike đáp xuống mũi một con thuyền, đôi cánh còn dang rộng, áo choàng như đang bay phần phật trong gió biển. Dù mất đầu và tay, dáng đứng đầy sức sống khiến nó trở thành kiệt tác điêu khắc chuyển động.", "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nike_of_Samothrace.jpg", "url": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace.jpg", "credit": "Ảnh: Adam Andrzejewski / Wikimedia · CC BY 3.0"},
-    {"title_vi": "Thần Psyche hồi sinh bởi nụ hôn thần Ái Tình", "meta": "Antonio Canova · đá cẩm thạch · 1787–1793", "desc": "Khoảnh khắc thần Cupid cúi xuống đánh thức nàng Psyche bằng một nụ hôn. Hai thân hình tạo thành đường cong chữ X duyên dáng, đá cẩm thạch được mài đến mức trông mềm như da thịt — đỉnh cao của điêu khắc Tân cổ điển.", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Psyche_revived_Louvre_MR1777.jpg/1920px-Psyche_revived_Louvre_MR1777.jpg", "url": "https://commons.wikimedia.org/wiki/File:Psyche_revived_Louvre_MR1777.jpg", "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"},
-    {"title_vi": "Bộ luật Hammurabi", "meta": "Babylon · đá bazan · ~1792–1750 TCN", "desc": "Cột đá cao hơn 2 mét khắc một trong những bộ luật thành văn xưa nhất nhân loại. Phía trên, vua Hammurabi đứng nhận quyền cai trị từ thần Mặt Trời Shamash; bên dưới là gần 300 điều luật — nơi ra đời nguyên tắc \"mắt đền mắt\".", "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG", "url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG", "credit": "Ảnh: Mbzt / Wikimedia · CC BY 3.0"},
-    {"title_vi": "Tượng người ghi chép ngồi", "meta": "Ai Cập cổ · đá vôi tô màu · ~2600–2350 TCN", "desc": "Một viên quan ghi chép ngồi xếp bằng, tấm giấy cói mở trên đùi, ánh mắt khảm pha lê nhìn thẳng sống động đến kỳ lạ sau hơn 4.000 năm. Nghề ghi chép ở Ai Cập là con đường quyền lực, nên được tạc với vẻ trang trọng.", "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypte_louvre_285_scribe.jpg", "url": "https://commons.wikimedia.org/wiki/File:Egypte_louvre_285_scribe.jpg", "credit": "Ảnh: Wikimedia Commons · CC BY-SA 3.0"}
+    {
+      "title_vi": "Nàng Mona Lisa (La Joconde)",
+      "meta": "Leonardo da Vinci · sơn dầu trên gỗ dương · ~1503–1519",
+      "desc": "Bức chân dung nổi tiếng nhất hành tinh. Nụ cười mơ hồ và ánh mắt như dõi theo người xem khiến nó thành biểu tượng của cả Louvre. Kỹ thuật \"sfumato\" làm đường nét tan vào nhau như sương khói.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Nữ thần Tự do dẫn dắt nhân dân",
+      "meta": "Eugène Delacroix · sơn dầu · 1830",
+      "desc": "Hình tượng nàng Marianne tay cầm cờ ba sắc, dẫn đoàn người vượt qua chướng ngại trong cuộc Cách mạng Tháng Bảy. Bức tranh trở thành biểu tượng của tự do và tinh thần Pháp — từng in trên tờ 100 franc.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg/1920px-Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_Le_28_Juillet._La_Libert%C3%A9_guidant_le_peuple.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chiếc bè của chiến thuyền Méduse",
+      "meta": "Théodore Géricault · sơn dầu · 1818–1819",
+      "desc": "Dựa trên vụ đắm tàu có thật: những người sống sót lênh đênh trên chiếc bè tạm bợ, giành giật sự sống. Khoảnh khắc họ thấy bóng tàu cứu phía chân trời được vẽ với kịch tính nghẹt thở — tuyên ngôn của hội họa Lãng mạn.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1920px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Lễ đăng quang của Napoléon",
+      "meta": "Jacques-Louis David · sơn dầu · 1805–1807",
+      "desc": "Tấm toan khổng lồ dài gần 10 mét ghi lại lễ đăng quang năm 1804. Napoléon tự tay đội vương miện cho hoàng hậu Joséphine thay vì để Giáo hoàng làm — một tuyên bố quyền lực. Hơn 150 nhân vật được vẽ sống động như ảnh chụp.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg/1920px-Jacques-Louis_David_-_The_Coronation_of_Napoleon_%281805-1807%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Tiệc cưới ở Cana",
+      "meta": "Paolo Veronese · sơn dầu · 1563",
+      "desc": "Bức tranh LỚN NHẤT trong Louvre — hơn 67 mét vuông, treo đối diện ngay nàng Mona Lisa. Vẽ phép lạ Chúa biến nước thành rượu, nhưng Veronese đặt vào khung cảnh tiệc tùng Venice xa hoa với hơn trăm thực khách.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Paolo_Veronese_008.jpg/1920px-Paolo_Veronese_008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paolo_Veronese_008.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Người thợ đăng ten",
+      "meta": "Johannes Vermeer · sơn dầu · ~1669–1671",
+      "desc": "Một trong những bức nhỏ nhất của Vermeer nhưng tinh tế bậc nhất. Cô gái cúi đầu chăm chú đan ren, ánh sáng dịu rọi lên từng sợi chỉ. Một khoảnh khắc đời thường yên tĩnh được nâng lên thành thơ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Johannes_Vermeer_-_The_lacemaker_%28c.1669-1671%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_The_lacemaker_(c.1669-1671).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Đức Mẹ, Chúa Hài đồng và Thánh Anne",
+      "meta": "Leonardo da Vinci · sơn dầu trên gỗ · ~1503–1519",
+      "desc": "Ba thế hệ trong một bố cục hình tháp mềm mại: Thánh Anne, Đức Mẹ Maria và Chúa Hài đồng đang với tay ôm một con cừu. Leonardo chau chuốt bức này suốt những năm cuối đời mà vẫn xem là chưa hoàn tất.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg/1920px-Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Virgin_and_Child_with_St_Anne_C2RMF_retouched.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Thần Vệ Nữ thành Milo",
+      "meta": "Hy Lạp cổ · đá cẩm thạch · ~130–100 TCN",
+      "desc": "Bức tượng nữ thần tình yêu Aphrodite tìm thấy trên đảo Milos năm 1820, nay mất cả hai cánh tay. Chính sự khuyết thiếu bí ẩn ấy lại khiến nàng thành một trong những tác phẩm điêu khắc được chiêm ngưỡng nhiều nhất thế giới.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Venus_de_Milo_Louvre_Ma399_n4.jpg/1920px-Venus_de_Milo_Louvre_Ma399_n4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Venus_de_Milo_Louvre_Ma399_n4.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Nữ thần Chiến thắng thành Samothrace",
+      "meta": "Hy Lạp hóa · đá cẩm thạch · ~190 TCN",
+      "desc": "Nữ thần Nike đáp xuống mũi một con thuyền, đôi cánh còn dang rộng, áo choàng như đang bay phần phật trong gió biển. Dù mất đầu và tay, dáng đứng đầy sức sống khiến nó trở thành kiệt tác điêu khắc chuyển động.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Nike_of_Samothrace.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nike_of_Samothrace.jpg",
+      "credit": "Ảnh: Adam Andrzejewski / Wikimedia · CC BY 3.0"
+    },
+    {
+      "title_vi": "Thần Psyche hồi sinh bởi nụ hôn thần Ái Tình",
+      "meta": "Antonio Canova · đá cẩm thạch · 1787–1793",
+      "desc": "Khoảnh khắc thần Cupid cúi xuống đánh thức nàng Psyche bằng một nụ hôn. Hai thân hình tạo thành đường cong chữ X duyên dáng, đá cẩm thạch được mài đến mức trông mềm như da thịt — đỉnh cao của điêu khắc Tân cổ điển.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Psyche_revived_Louvre_MR1777.jpg/1920px-Psyche_revived_Louvre_MR1777.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Psyche_revived_Louvre_MR1777.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Bộ luật Hammurabi",
+      "meta": "Babylon · đá bazan · ~1792–1750 TCN",
+      "desc": "Cột đá cao hơn 2 mét khắc một trong những bộ luật thành văn xưa nhất nhân loại. Phía trên, vua Hammurabi đứng nhận quyền cai trị từ thần Mặt Trời Shamash; bên dưới là gần 300 điều luật — nơi ra đời nguyên tắc \"mắt đền mắt\".",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG",
+      "credit": "Ảnh: Mbzt / Wikimedia · CC BY 3.0"
+    },
+    {
+      "title_vi": "Tượng người ghi chép ngồi",
+      "meta": "Ai Cập cổ · đá vôi tô màu · ~2600–2350 TCN",
+      "desc": "Một viên quan ghi chép ngồi xếp bằng, tấm giấy cói mở trên đùi, ánh mắt khảm pha lê nhìn thẳng sống động đến kỳ lạ sau hơn 4.000 năm. Nghề ghi chép ở Ai Cập là con đường quyền lực, nên được tạc với vẻ trang trọng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Egypte_louvre_285_scribe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypte_louvre_285_scribe.jpg",
+      "credit": "Ảnh: Wikimedia Commons · CC BY-SA 3.0"
+    },
+    {
+      "title_vi": "Bò thần có cánh Lamassu",
+      "meta": "Thạch cao tuyết hoa · Assyria, cung điện vua Sargon II ở Khorsabad · khoảng 713–706 TCN",
+      "desc": "Những vị thần đầu người, mình bò, cánh chim đứng gác cổng cung điện để xua đuổi tà ma. Đếm kỹ sẽ thấy con bò có năm chân: nhìn thẳng thì nó đứng yên, nhìn nghiêng thì nó đang bước đi. Mỗi bức tượng nặng hàng chục tấn.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Lamassu_%28Winged_Bull%29_of_Throne_Room_of_Palace_of_Sargon_II%2C_Khorsabad%2C_Assyria_%2827681700183%29.jpg/1920px-Lamassu_%28Winged_Bull%29_of_Throne_Room_of_Palace_of_Sargon_II%2C_Khorsabad%2C_Assyria_%2827681700183%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamassu_(Winged_Bull)_of_Throne_Room_of_Palace_of_Sargon_II,_Khorsabad,_Assyria_(27681700183).jpg",
+      "credit": "Ảnh: Gary Todd · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Đại Nhân sư Tanis",
+      "meta": "Đá granit hồng · Ai Cập · có thể từ khoảng 2600 TCN",
+      "desc": "Một trong những tượng nhân sư lớn nhất nằm ngoài Ai Cập, mình sư tử, đầu pharaoh. Không ai biết chắc nó được tạc dưới thời vua nào, vì nhiều pharaoh đời sau đã khắc đè tên mình lên. Tượng được tìm thấy ở thành Tanis, vùng châu thổ sông Nile.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Great_Sphinx_of_Tanis%2C_Paris_alt.jpg/1920px-Great_Sphinx_of_Tanis%2C_Paris_alt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Tanis,_Paris_alt.jpg",
+      "credit": "Ảnh: Wilfredor · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Phù điêu đội cung thủ",
+      "meta": "Gạch tráng men · Ba Tư, cung điện vua Darius I ở Susa · khoảng 510 TCN",
+      "desc": "Những người lính cận vệ của vua Ba Tư bước đi thành hàng, tay cầm giáo, vai đeo cung và ống tên. Bức tường được ghép từ những viên gạch tráng men màu, sau hơn 2.500 năm vẫn còn tươi. Áo choàng của mỗi người lính có hoa văn khác nhau.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg/1920px-Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Archers_frieze_Darius_1st_Palace_Suse_Louvre_AOD_488_a.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Lời thề của anh em nhà Horatii",
+      "meta": "Jacques-Louis David · sơn dầu · 1784",
+      "desc": "Ba anh em giơ tay thề với cha sẽ chiến đấu đến chết vì thành Rome, còn những người phụ nữ bên phải gục xuống vì biết sắp mất người thân. Đường nét thẳng, cứng như tượng đá: đây là bức tranh mở đầu trường phái Tân cổ điển. Nó ra đời năm năm trước Cách mạng Pháp.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg/1920px-Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Oath_of_the_Horatii_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Đức Mẹ trong hang đá",
+      "meta": "Leonardo da Vinci · sơn dầu · khoảng 1483–1486",
+      "desc": "Đức Mẹ, Chúa Hài đồng, thánh Gioan nhỏ và một thiên thần gặp nhau giữa một hang đá đầy cây cỏ. Ánh sáng mờ ảo và những vách đá kỳ lạ cho thấy Leonardo vừa là họa sĩ vừa là nhà quan sát tự nhiên. Có hai phiên bản của bức tranh: một ở Louvre, một ở Phòng trưng bày Quốc gia London.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg/1920px-Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Leonardo_Da_Vinci_-_Vergine_delle_Rocce_(Louvre).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "La Belle Ferronnière",
+      "meta": "Leonardo da Vinci · sơn dầu trên gỗ · khoảng 1490–1496",
+      "desc": "Người phụ nữ trong tranh chưa ai biết chắc là ai, có thể là một tình nhân của công tước Milan. Cái tên \"Ferronnière\" đến từ sợi dây mảnh đeo ngang trán, kiểu trang sức về sau được gọi theo tên bức tranh. Ánh mắt cô nhìn lướt qua người xem, như đang bận nghĩ chuyện khác.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg/1920px-La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Belle_Ferroni%C3%A8re_-_Google_Arts.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chân dung Baldassare Castiglione",
+      "meta": "Raphael · sơn dầu · khoảng 1514–1515",
+      "desc": "Castiglione là bạn thân của Raphael và là tác giả cuốn \"Sách về người cận thần\", dạy cách cư xử của giới quý tộc thời Phục hưng. Raphael vẽ ông chỉ bằng các sắc xám, đen và kem, ánh mắt điềm tĩnh và ấm áp. Hơn một thế kỷ sau, Rembrandt và Rubens đều từng chép lại bức chân dung này.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg/1920px-Baldassare_Castiglione%2C_by_Raffaello_Sanzio%2C_from_C2RMF_retouched.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Baldassare_Castiglione,_by_Raffaello_Sanzio,_from_C2RMF_retouched.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Kẻ gian lận với quân át rô",
+      "meta": "Georges de La Tour · sơn dầu · khoảng 1635–1638",
+      "desc": "Chàng trai trẻ giàu có bên phải mải nhìn bài, không biết ba người còn lại đang lừa mình. Ánh mắt liếc ngang của cô hầu và bà chủ nói lên tất cả, còn gã bên trái giấu quân át rô sau lưng. Bức tranh như một bài học về những cám dỗ: cờ bạc, rượu và nhục dục.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg/1920px-Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Tricheur_%C3%A0_l%27as_de_carreau_-_Georges_de_La_Tour_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1972_8.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chuyến hành hương tới đảo Cythera",
+      "meta": "Antoine Watteau · sơn dầu · 1717",
+      "desc": "Những đôi tình nhân trong trang phục lụa là chuẩn bị rời hòn đảo của thần Vệ Nữ, nơi tình yêu ngự trị. Watteau nộp bức tranh này để vào Viện Hàn lâm Pháp, và viện phải đặt ra một thể loại mới cho nó: \"fête galante\", tức \"hội vui của giới thanh lịch\". Màu sắc nhẹ như sương mở đầu cho phong cách Rococo.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg/1920px-L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Những người phụ nữ Alger",
+      "meta": "Eugène Delacroix · sơn dầu · 1834",
+      "desc": "Năm 1832, Delacroix theo một phái đoàn ngoại giao sang Bắc Phi và được phép bước vào khuê phòng của một gia đình ở Alger. Ông mang về những ký họa đầy màu sắc, rồi vẽ thành bức tranh này. Hơn một thế kỷ sau, Picasso vẽ lại nó tới mười lăm phiên bản.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Eug%C3%A8ne_Delacroix_-_The_Women_of_Algiers%2C_1834.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_The_Women_of_Algiers,_1834.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Mùa hè",
+      "meta": "Giuseppe Arcimboldo · sơn dầu · 1573",
+      "desc": "Nhìn xa là một khuôn mặt người, nhìn gần là cả một vườn rau quả mùa hè: má là quả đào, mũi là quả dưa chuột, tai là bắp ngô. Arcimboldo vẽ bộ Bốn mùa cho hoàng đế Maximilian II và còn khéo dệt tên mình vào cổ áo rơm. Những bức chân dung \"ghép\" này khiến giới siêu thực thế kỷ 20 rất thích thú.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Arcimboldo_-_Les_saisons_-_L%27%C3%A9t%C3%A9.jpg/1920px-Arcimboldo_-_Les_saisons_-_L%27%C3%A9t%C3%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arcimboldo_-_Les_saisons_-_L%27%C3%A9t%C3%A9.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chân dung vua Charles VII",
+      "meta": "Jean Fouquet · sơn dầu trên gỗ · khoảng 1445–1450",
+      "desc": "Vị vua được Jeanne d'Arc giúp lên ngôi hiện ra sau rèm cửa như đang đứng ở ban công. Khung tranh ghi dòng chữ \"Vị vua chiến thắng của nước Pháp\", nhưng gương mặt ông lại mệt mỏi và đầy hoài nghi. Đây là một trong những bức chân dung độc lập sớm nhất của hội họa Pháp.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Charles_VII_by_Jean_Fouquet_1445_1450.2.jpg/1920px-Charles_VII_by_Jean_Fouquet_1445_1450.2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_VII_by_Jean_Fouquet_1445_1450.2.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    }
   ]
 }

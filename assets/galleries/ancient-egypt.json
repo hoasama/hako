@@ -4,18 +4,244 @@
   "title_en": "Ancient Egypt",
   "source": "The Met Open Access (CC0)",
   "intro_vi": "Bước vào gian phòng của những người sống bên bờ sông Nile hơn ba nghìn năm trước. Mỗi món đồ nhỏ — một con bùa, một chiếc vòng cổ, một cây đàn hạc — đều mang theo niềm tin về sự sống, cái chết và vĩnh hằng.",
+  "panorama": {
+    "title_vi": "Quần thể kim tự tháp Giza",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Giza_pyramid_complex_-_360.jpg/3840px-Giza_pyramid_complex_-_360.jpg",
+    "v_fov": 62,
+    "credit": "Ảnh: kallerna · CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0) · Wikimedia Commons"
+  },
+  "video_360": {
+    "title_vi": "Đền Dendur từ bình minh đến hoàng hôn",
+    "url": "https://www.youtube.com/watch?v=h9OTCFAmbmA",
+    "credit": "Video 360° của The Met (The Met 360° Project) · xem trên YouTube"
+  },
   "items": [
-    {"title_vi": "Tấm chắn cổ tay của cung thủ", "meta": "Da · ~1981–1550 TCN · Trung Vương quốc", "desc": "Cung thủ Ai Cập đeo miếng da này ở cổ tay để dây cung bật lại không làm rách da. Một vật dụng đời thường, nhưng còn nguyên sau gần 4.000 năm.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/57515.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/57515.jpg", "url": "https://www.metmuseum.org/art/collection/search/556018"},
-    {"title_vi": "Bát đựng dầu thơm hình hai con khỉ", "meta": "Đá anhydrite · ~1800–1550 TCN", "desc": "Hai con khỉ ôm lấy miệng bát, loại dầu thơm quý từng được đựng bên trong. Khỉ trong nghệ thuật Ai Cập thường gắn với thần Mặt Trời và sự tái sinh.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/30.8.139.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/30.8.139.jpg", "url": "https://www.metmuseum.org/art/collection/search/544037"},
-    {"title_vi": "Bùa hình con ruồi", "meta": "Men faience · 664–332 TCN · Hậu kỳ", "desc": "Con ruồi tượng trưng cho sự bền bỉ, lì lợm. Bùa ruồi vàng từng được trao cho binh lính như huân chương vì lòng dũng cảm — ở đây là bản nhỏ bằng men gốm.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/15.43.47_top.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/15.43.47_top.jpg", "url": "https://www.metmuseum.org/art/collection/search/545197"},
-    {"title_vi": "Chuỗi hạt hình ống", "meta": "Men faience · ~2381–2323 TCN · Cổ Vương quốc", "desc": "Những hạt faience xanh lam — chất liệu nhân tạo đầu tiên của loài người — được xâu thành chuỗi đeo cổ. Màu xanh tượng trưng cho nước và sự sống.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/14.7.97_EGDP021681.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/14.7.97_EGDP021681.jpg", "url": "https://www.metmuseum.org/art/collection/search/547096"},
-    {"title_vi": "Phách gõ nhịp", "meta": "Ngà · ~1850–1750 TCN · Trung Vương quốc", "desc": "Nhạc cụ gõ hình bàn tay, dùng đánh nhịp trong lễ hội và nghi thức. Hình bàn tay giơ lên vừa giữ nhịp vừa xua đuổi tà khí.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/11.151.622_EGDP018545.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/11.151.622_EGDP018545.jpg", "url": "https://www.metmuseum.org/art/collection/search/557432"},
-    {"title_vi": "Phách gõ nhịp (đôi)", "meta": "Ngà · ~1900–1800 TCN · Trung Vương quốc", "desc": "Một chiếc phách khác, mòn nhẵn vì năm tháng. Hai chiếc gõ vào nhau tạo âm thanh lách cách dẫn dắt điệu múa.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/09.180.1251.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/09.180.1251.jpg", "url": "https://www.metmuseum.org/art/collection/search/546651"},
-    {"title_vi": "Đàn hạc", "meta": "Gỗ · ~1580–1295 TCN · đầu Tân Vương quốc", "desc": "Cây đàn hạc gỗ từng ngân lên trong các bữa tiệc và nghi lễ. Âm nhạc với người Ai Cập không chỉ để vui — nó là cầu nối với thần linh.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/LC-25_3_306_EGDP026451.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/LC-25_3_306_EGDP026451.jpg", "url": "https://www.metmuseum.org/art/collection/search/555866"},
-    {"title_vi": "Bùa Mắt Wedjat", "meta": "Faience, aragonite · ~1080–664 TCN", "desc": "Con mắt của thần Horus — biểu tượng nổi tiếng nhất Ai Cập. Nó bảo vệ, chữa lành và mang lại sức khỏe. Người sống đeo nó, người chết cũng mang theo xuống mộ.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/26.7.1032_EGDP011735.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/26.7.1032_EGDP011735.jpg", "url": "https://www.metmuseum.org/art/collection/search/561047"},
-    {"title_vi": "Bùa Mắt Wedjat có cánh", "meta": "Men faience · ~1080–664 TCN", "desc": "Một biến thể cầu kỳ hơn: Mắt Wedjat mọc thêm cánh và các biểu tượng bảo hộ. Càng nhiều chi tiết, sức mạnh che chở càng lớn.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP164714.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/DP164714.jpg", "url": "https://www.metmuseum.org/art/collection/search/552777"},
-    {"title_vi": "Tượng người phụ nữ lùn", "meta": "Men faience · ~1981–1640 TCN · Trung Vương quốc", "desc": "Người lùn trong xã hội Ai Cập không bị kỳ thị — nhiều người giữ vị trí quan trọng và gắn với thần Bes, vị thần bảo hộ gia đình và trẻ nhỏ.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/1972.48_front.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/1972.48_front.jpg", "url": "https://www.metmuseum.org/art/collection/search/556559"},
-    {"title_vi": "Vòng cổ bản rộng", "meta": "Vàng, mã não đỏ, hắc diện, thủy tinh · ~1479–1425 TCN · Tân Vương quốc", "desc": "Món trang sức lộng lẫy nhất phòng. Vòng cổ bản rộng phủ kín ngực, dành cho giới quý tộc — và được chôn theo để đeo cả ở thế giới bên kia.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP116097.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/DP116097.jpg", "url": "https://www.metmuseum.org/art/collection/search/547636"},
-    {"title_vi": "Bùa con nhím đeo dây", "meta": "Đá steatite tráng men, dây lanh · ~1750–1700 TCN · Trung Vương quốc", "desc": "Nhím ngủ đông rồi thức dậy — nên tượng trưng cho sự hồi sinh. Chiếc bùa nhỏ này vẫn còn nguyên sợi dây lanh gốc sau 3.700 năm.", "image": "https://images.metmuseum.org/CRDImages/eg/web-large/DP109381.jpg", "hires": "https://images.metmuseum.org/CRDImages/eg/original/DP109381.jpg", "url": "https://www.metmuseum.org/art/collection/search/545175"}
+    {
+      "title_vi": "Tấm chắn cổ tay của cung thủ",
+      "meta": "Da · ~1981–1550 TCN · Trung Vương quốc",
+      "desc": "Cung thủ Ai Cập đeo miếng da này ở cổ tay để dây cung bật lại không làm rách da. Một vật dụng đời thường, nhưng còn nguyên sau gần 4.000 năm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Archer%27s_wrist_guard_MET_57515.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Archer%27s_wrist_guard_MET_57515.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/556018", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/Man_with_a_Bow_Case_and_Quiver%2C_Tomb_of_Puyemre_MET_30.4.216_EGDP013000.jpg",
+        "caption_vi": "Trên tường lăng mộ quan Puyemre (~1479 TCN), một người mang bao cung và ống tên. Khi giương cung, cung thủ đeo tấm da như món này ở cổ tay cầm cung để dây cung bật lại không quất vào da.",
+        "credit": "Tranh chép từ lăng mộ Puyemre (TT 39) · Hugh R. Hopgood · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Bát đựng dầu thơm hình hai con khỉ",
+      "meta": "Đá anhydrite · ~1800–1550 TCN",
+      "desc": "Hai con khỉ ôm lấy miệng bát, loại dầu thơm quý từng được đựng bên trong. Khỉ trong nghệ thuật Ai Cập thường gắn với thần Mặt Trời và sự tái sinh.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ointment_Bowl_with_Two_Monkeys_in_Relief_MET_30.8.139.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Ointment_Bowl_with_Two_Monkeys_in_Relief_MET_30.8.139.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/544037", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Guests_at_a_Banquet_-_MET_30.4.105.jpg",
+        "caption_vi": "Khách dự tiệc trong lăng mộ Nebamun và Ipuky (~1390–1349 TCN). Người Ai Cập thoa dầu thơm lên da và tóc khi dự tiệc; dầu quý được cất trong những chiếc bát nhỏ như thế này.",
+        "credit": "Tranh chép từ lăng mộ Nebamun và Ipuky (TT 181) · Nina M. Davies · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Bùa hình con ruồi",
+      "meta": "Men faience · 664–332 TCN · Hậu kỳ",
+      "desc": "Con ruồi tượng trưng cho sự bền bỉ, lì lợm. Bùa ruồi vàng từng được trao cho binh lính như huân chương vì lòng dũng cảm — ở đây là bản nhỏ bằng men gốm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fly_amulet_MET_15.43.47_top.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Fly_amulet_MET_15.43.47_top.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/545197", "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Chuỗi hạt hình ống",
+      "meta": "Men faience · ~2381–2323 TCN · Cổ Vương quốc",
+      "desc": "Những hạt faience xanh lam — chất liệu nhân tạo đầu tiên của loài người — được xâu thành chuỗi đeo cổ. Màu xanh tượng trưng cho nước và sự sống.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/String_of_tubular_beads_MET_14.7.97_EGDP021681.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/4/45/String_of_tubular_beads_MET_14.7.97_EGDP021681.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/547096", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Stringing_and_Drilling_Beads%2C_Tomb_of_Rekhmire_MET_31.6.25_EGDP017255.jpg",
+        "caption_vi": "Thợ thủ công trong lăng mộ quan tể tướng Rekhmire (thế kỷ 15 TCN) dùng khoan cung để khoan lỗ từng hạt rồi xâu thành chuỗi, đúng cách làm ra những chuỗi hạt như thế này.",
+        "credit": "Tranh chép từ lăng mộ Rekhmire (TT 100) · Nina M. Davies · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Phách gõ nhịp",
+      "meta": "Ngà · ~1850–1750 TCN · Trung Vương quốc",
+      "desc": "Nhạc cụ gõ hình bàn tay, dùng đánh nhịp trong lễ hội và nghi thức. Hình bàn tay giơ lên vừa giữ nhịp vừa xua đuổi tà khí.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Clapper_MET_11.151.622_EGDP018545.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Clapper_MET_11.151.622_EGDP018545.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/557432", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Priestesses_and_Dancers%2C_Tomb_of_Senet_MET_DP275088.jpg",
+        "caption_vi": "Nữ tư tế và vũ công trong lăng mộ bà Senet (~1970 TCN), cùng thời Trung Vương quốc với chiếc phách này. Những điệu múa nghi lễ như vậy cần tiếng phách gõ để giữ nhịp.",
+        "credit": "Tranh chép từ lăng mộ Senet (TT 60) · Hugh R. Hopgood · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Phách gõ nhịp (đôi)",
+      "meta": "Ngà · ~1900–1800 TCN · Trung Vương quốc",
+      "desc": "Một chiếc phách khác, mòn nhẵn vì năm tháng. Hai chiếc gõ vào nhau tạo âm thanh lách cách dẫn dắt điệu múa.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Clapper_MET_09.180.1251.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Clapper_MET_09.180.1251.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/546651", "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Đàn hạc",
+      "meta": "Gỗ · ~1580–1295 TCN · đầu Tân Vương quốc",
+      "desc": "Cây đàn hạc gỗ từng ngân lên trong các bữa tiệc và nghi lễ. Âm nhạc với người Ai Cập không chỉ để vui — nó là cầu nối với thần linh.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Harp_MET_LC-25_3_306_EGDP026451.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/5/52/Harp_MET_LC-25_3_306_EGDP026451.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/555866", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Banquet_Scene_with_Musicians%2C_Tomb_of_Nakht_MET_LC-15_5_19j-k_EGDP028769.jpg",
+        "caption_vi": "Cảnh tiệc có nhạc công trong lăng mộ Nakht (~1400–1352 TCN), cùng thời với cây đàn hạc này. Tiếng đàn hạc vang lên cùng sáo và đàn luýt trong những bữa tiệc như thế.",
+        "credit": "Tranh chép từ lăng mộ Nakht (TT 52) · Norman de Garis Davies · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Bùa Mắt Wedjat",
+      "meta": "Faience, aragonite · ~1080–664 TCN",
+      "desc": "Con mắt của thần Horus — biểu tượng nổi tiếng nhất Ai Cập. Nó bảo vệ, chữa lành và mang lại sức khỏe. Người sống đeo nó, người chết cũng mang theo xuống mộ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Wedjat_Eye_Amulet_MET_26.7.1032_EGDP011735.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/561047", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Nakhtamun%27s_Funeral_Procession%2C_Tomb_of_Nakhtamun_MET_33.8.20_EGDP019651_Cropped.jpg",
+        "caption_vi": "Đoàn đưa tang trong lăng mộ Nakhtamun (Vương triều 19). Bùa Mắt Wedjat thường được đặt giữa các lớp vải liệm xác ướp để che chở người chết trên đường sang thế giới bên kia.",
+        "credit": "Tranh chép từ lăng mộ Nakhtamun (TT 341) · Nina M. Davies · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Bùa Mắt Wedjat có cánh",
+      "meta": "Men faience · ~1080–664 TCN",
+      "desc": "Một biến thể cầu kỳ hơn: Mắt Wedjat mọc thêm cánh và các biểu tượng bảo hộ. Càng nhiều chi tiết, sức mạnh che chở càng lớn.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Wedjat_eye_Amulet_MET_DP164714.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Wedjat_eye_Amulet_MET_DP164714.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/552777", "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tượng người phụ nữ lùn",
+      "meta": "Men faience · ~1981–1640 TCN · Trung Vương quốc",
+      "desc": "Người lùn trong xã hội Ai Cập không bị kỳ thị — nhiều người giữ vị trí quan trọng và gắn với thần Bes, vị thần bảo hộ gia đình và trẻ nhỏ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Figure_of_a_Female_Dwarf_MET_1972.48_front.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Figure_of_a_Female_Dwarf_MET_1972.48_front.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/556559", "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Vòng cổ bản rộng",
+      "meta": "Vàng, mã não đỏ, hắc diện, thủy tinh · ~1479–1425 TCN · Tân Vương quốc",
+      "desc": "Món trang sức lộng lẫy nhất phòng. Vòng cổ bản rộng phủ kín ngực, dành cho giới quý tộc — và được chôn theo để đeo cả ở thế giới bên kia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Broad_Collar_MET_DP116097.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/9/99/Broad_Collar_MET_DP116097.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/547636", "credit": "The Met Open Access · CC0 · Wikimedia Commons",
+      "context": {
+        "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Women_at_a_Banquet%2C_Tomb_of_Rekhmire_MET_30.4.78_EGDP012987.jpg",
+        "caption_vi": "Các phu nhân dự tiệc trong lăng mộ quan tể tướng Rekhmire, cùng thời với chiếc vòng cổ này. Để ý những chiếc vòng cổ bản rộng nhiều màu phủ trên ngực họ.",
+        "credit": "Tranh chép từ lăng mộ Rekhmire (TT 100) · Nina M. Davies · The Met · CC0 (qua Wikimedia Commons)"
+      }
+    },
+    {
+      "title_vi": "Bùa con nhím đeo dây",
+      "meta": "Đá steatite tráng men, dây lanh · ~1750–1700 TCN · Trung Vương quốc",
+      "desc": "Nhím ngủ đông rồi thức dậy — nên tượng trưng cho sự hồi sinh. Chiếc bùa nhỏ này vẫn còn nguyên sợi dây lanh gốc sau 3.700 năm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hedgehog_Amulet_on_a_String_MET_DP109381.jpg",
+      "hires": "https://upload.wikimedia.org/wikipedia/commons/8/84/Hedgehog_Amulet_on_a_String_MET_DP109381.jpg",
+      "url": "https://www.metmuseum.org/art/collection/search/545175", "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Hà mã \"William\"",
+      "meta": "Gốm men faience · Trung Vương quốc, Vương triều 12 · khoảng 1961–1878 TCN",
+      "desc": "Chú hà mã xanh vẽ đầy hoa sen này là linh vật được yêu thích nhất của The Met, được đặt tên thân mật là William. Với người Ai Cập, hà mã là con vật nguy hiểm bậc nhất trên sông Nile. Ba chân của tượng từng bị cố ý đập gãy để nó không thể làm hại người chết ở thế giới bên kia.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Standing_Hippopotamus_MET_DP248993.jpg/1920px-Standing_Hippopotamus_MET_DP248993.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Standing_Hippopotamus_MET_DP248993.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Đền Dendur",
+      "meta": "Sa thạch · Nubia · hoàn thành khoảng năm 10 TCN, thời hoàng đế Augustus",
+      "desc": "Ngôi đền nhỏ thờ nữ thần Isis được xây khi La Mã cai trị Ai Cập. Khi đập Aswan sắp nhấn chìm vùng Nubia, Ai Cập tặng đền cho nước Mỹ để cảm ơn sự giúp đỡ cứu các di tích. Từng khối đá được chở qua đại dương và dựng lại nguyên vẹn trong một gian phòng kính của The Met.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/The_Temple_of_Dendur_MET_DP240337.jpg/1920px-The_Temple_of_Dendur_MET_DP240337.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Temple_of_Dendur_MET_DP240337.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tượng ngồi của nữ hoàng Hatshepsut",
+      "meta": "Đá vôi · Tân Vương quốc, Vương triều 18 · khoảng 1479–1458 TCN",
+      "desc": "Hatshepsut là một trong số ít phụ nữ trở thành pharaoh. Tượng giữ dáng người nữ nhưng đội khăn và mang danh hiệu của một vị vua. Sau khi bà mất, người kế vị cho đập phá tượng của bà; các nhà khảo cổ đã ghép lại tượng này từ nhiều mảnh vỡ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Seated_Statue_of_Hatshepsut_MET_21V_CAT096R3.jpg/1920px-Seated_Statue_of_Hatshepsut_MET_21V_CAT096R3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Seated_Statue_of_Hatshepsut_MET_21V_CAT096R3.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tượng nhân sư Hatshepsut",
+      "meta": "Tượng nhân sư · Tân Vương quốc, Vương triều 18 · khoảng 1479–1458 TCN",
+      "desc": "Gương mặt nữ hoàng Hatshepsut gắn trên thân và bờm sư tử, biểu tượng của sức mạnh vương quyền. Những tượng nhân sư như thế xếp hàng dọc lối vào ngôi đền tang lễ của bà ở Deir el-Bahri. Cũng như các tượng khác của bà, nó từng bị đập vỡ và vùi xuống đất.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Sphinx_of_Hatshepsut_MET_21V_CAT089R3.jpg/1920px-Sphinx_of_Hatshepsut_MET_21V_CAT089R3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sphinx_of_Hatshepsut_MET_21V_CAT089R3.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mô hình thuyền chèo của Meketre",
+      "meta": "Gỗ trát thạch cao và sơn màu · Trung Vương quốc, Vương triều 12 · khoảng 1981–1975 TCN",
+      "desc": "Năm 1920, các nhà khảo cổ tìm thấy một phòng nhỏ bí mật trong mộ quan đại thần Meketre, chứa đầy mô hình gỗ: thuyền, xưởng bánh, lò bia, chuồng gia súc. Chúng giúp người chết tiếp tục cuộc sống sung túc ở thế giới bên kia. Trên thuyền, các tay chèo vẫn ngồi đều hàng sau gần 4.000 năm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Travelling_Boat_being_Rowed_MET_DP165684.jpg/1920px-Travelling_Boat_being_Rowed_MET_DP165684.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Travelling_Boat_being_Rowed_MET_DP165684.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mảnh khuôn mặt hoàng hậu",
+      "meta": "Đá jasper vàng · Tân Vương quốc, thời Amarna · khoảng 1353–1336 TCN",
+      "desc": "Chỉ còn lại đôi môi và chiếc cằm, nhưng đường cong mềm mại đủ khiến người xem ngẩn ngơ. Đá jasper vàng rất cứng và quý, chỉ dành cho hoàng gia. Người ta đoán đây là hoàng hậu Nefertiti hoặc Tiye, nhưng chưa ai chắc chắn.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Fragment_of_a_Queen%27s_Face_MET_DP340883.jpg/1920px-Fragment_of_a_Queen%27s_Face_MET_DP340883.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_Queen%27s_Face_MET_DP340883.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Khuôn mặt vua Senwosret III",
+      "meta": "Tượng đầu · Trung Vương quốc, Vương triều 12 · khoảng 1878–1840 TCN",
+      "desc": "Khác với những pharaoh trẻ mãi không già, Senwosret III được tạc với mí mắt nặng trĩu, má hóp và đôi tai to. Đó là gương mặt của một vị vua từng trải, mang gánh nặng cai trị đất nước. Những bức tượng như thế này rất hiếm trong nghệ thuật Ai Cập.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Face_of_Senwosret_III_MET_DP330253.jpg/1920px-Face_of_Senwosret_III_MET_DP330253.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Face_of_Senwosret_III_MET_DP330253.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Bình canopic của Heriheb",
+      "meta": "Thời Hậu kỳ · khoảng 522–343 TCN",
+      "desc": "Khi ướp xác, người Ai Cập lấy nội tạng ra, ướp riêng và cất vào bốn chiếc bình như thế này. Mỗi bình được một trong bốn người con của thần Horus canh giữ. Nắp bình thường tạc đầu người, khỉ đầu chó, chó rừng hoặc chim ưng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Canopic_jar_of_Heriheb_MET_21.5ab_front.jpg/1920px-Canopic_jar_of_Heriheb_MET_21.5ab_front.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Canopic_jar_of_Heriheb_MET_21.5ab_front.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tượng shabti và quan tài nhỏ",
+      "meta": "Khoảng 1580–1479 TCN · cuối thời Trung gian thứ hai – đầu Tân Vương quốc",
+      "desc": "Người Ai Cập tin rằng ở thế giới bên kia, người chết vẫn có thể bị gọi đi cày ruộng hay đắp đê. Tượng shabti được chôn theo để làm thay việc ấy, trên mình khắc câu thần chú \"Có tôi đây!\". Tượng này còn có cả một chiếc quan tài nhỏ riêng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Shabti_and_Shabti_Coffin_MET_14.10.10abc.jpg/1920px-Shabti_and_Shabti_Coffin_MET_14.10.10abc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shabti_and_Shabti_Coffin_MET_14.10.10abc.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Sách của người chết",
+      "meta": "Giấy cói · thời Hậu kỳ · khoảng 664–332 TCN",
+      "desc": "\"Sách của người chết\" là tập thần chú chép trên giấy cói, đặt trong mộ để dẫn đường cho linh hồn qua thế giới bên kia. Hai chương 100 và 129 trên tờ giấy này giúp người chết bước lên con thuyền của thần Mặt Trời Ra. Chữ tượng hình và hình vẽ đi cùng nhau như một cuốn sách có minh họa.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Book_of_the_Dead_Papyrus_with_Chapters_100_and_129_MET_DP244339.jpg/1920px-Book_of_the_Dead_Papyrus_with_Chapters_100_and_129_MET_DP244339.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Book_of_the_Dead_Papyrus_with_Chapters_100_and_129_MET_DP244339.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mặt nạ xác ướp",
+      "meta": "Vải bồi thạch cao (cartonnage) · thời La Mã · khoảng năm 60–70",
+      "desc": "Mặt nạ của một người phụ nữ sống khi Ai Cập đã thuộc về La Mã. Kiểu tóc và trang sức theo thời trang La Mã, nhưng mặt nạ vẫn giữ nghi lễ ướp xác cổ xưa của Ai Cập. Hai nền văn hóa hòa vào nhau trên cùng một khuôn mặt.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Mummy_Mask_MET_29I_E13AR3.jpg/1920px-Mummy_Mask_MET_29I_E13AR3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mummy_Mask_MET_29I_E13AR3.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tượng nữ thần Sekhmet",
+      "meta": "Đá granodiorit · Tân Vương quốc, Vương triều 18, thời vua Amenhotep III · khoảng 1390–1352 TCN",
+      "desc": "Sekhmet đầu sư tử là nữ thần của chiến tranh và dịch bệnh, nhưng cũng là thần chữa lành. Vua Amenhotep III cho tạc hàng trăm tượng bà để cầu tai qua nạn khỏi. Nhiều bức tượng như thế này nay nằm rải rác ở các bảo tàng khắp thế giới.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Statue_of_the_Goddess_Sakhmet_MET_DP112606.jpg/1920px-Statue_of_the_Goddess_Sakhmet_MET_DP112606.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Statue_of_the_Goddess_Sakhmet_MET_DP112606.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    }
   ]
 }

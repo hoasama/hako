@@ -1,0 +1,201 @@
+{
+  "gallery_id": "moma",
+  "title_vi": "Kiệt tác MoMA",
+  "title_en": "MoMA · Early Modern Art",
+  "source": "Wikimedia Commons · Phạm vi công cộng",
+  "intro_vi": "Bảo tàng Nghệ thuật Hiện đại (MoMA) ở New York lưu giữ những bước ngoặt lớn nhất của hội họa thế kỷ 20. Gian phòng này gom hai mươi bốn tác phẩm thuộc bộ sưu tập MoMA từ thời kỳ đầu, khi các họa sĩ bắt đầu phá bỏ lối vẽ cũ: từ bầu trời cuộn xoáy của Van Gogh đến hình vuông trắng của Malevich.",
+  "items": [
+    {
+      "title_vi": "Đêm đầy sao",
+      "meta": "Vincent van Gogh · sơn dầu · 1889",
+      "desc": "Van Gogh vẽ bức này từ khung cửa sổ phòng ông ở trại an dưỡng Saint-Rémy. Bầu trời cuộn xoáy như sóng, cây bách đen vươn lên như ngọn lửa, còn ngôi làng bên dưới thì lặng im. Ngày nay đây là bức tranh được nhiều người nhận ra nhất của MoMA.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Người Digan ngủ",
+      "meta": "Henri Rousseau · sơn dầu · 1897",
+      "desc": "Dưới trăng sa mạc, một người phụ nữ ngủ say bên cây đàn mandolin và vò nước, còn con sư tử chỉ cúi xuống đánh hơi rồi lặng lẽ đi qua. Rousseau là nhân viên thuế quan, tự học vẽ, nên người ta gọi ông là \"Le Douanier\". Lối vẽ ngây thơ của ông từng bị chế giễu, về sau lại được các họa sĩ tiên phong tôn sùng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/1920px-La_Boh%C3%A9mienne_endormie.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Giấc mơ",
+      "meta": "Henri Rousseau · sơn dầu · 1910",
+      "desc": "Một người phụ nữ nằm trên chiếc sofa nhung giữa rừng rậm đầy lá khổng lồ, chim chóc và hai con sư tử. Rousseau chưa từng rời nước Pháp; khu rừng này ông dựng nên từ những lần dạo vườn bách thảo Paris. Đây là bức tranh lớn cuối cùng của ông, hoàn thành vài tháng trước khi ông mất.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg/1920px-Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Le_R%C3%AAve_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Hoa súng · Mây phản chiếu trên ao",
+      "meta": "Claude Monet · sơn dầu, ba tấm · 1914–1926",
+      "desc": "Những năm cuối đời, Monet gần như chỉ vẽ ao súng trong khu vườn của ông ở Giverny. Mặt nước, mây trời và hoa súng hòa vào nhau, không còn đường chân trời. Bộ ba tấm ở MoMA dài gần 13 mét, đủ ôm trọn người xem như đang đứng bên bờ ao.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Claude_Monet_-_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg/1920px-Claude_Monet_-_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Người tắm",
+      "meta": "Paul Cézanne · sơn dầu · khoảng 1885",
+      "desc": "Một chàng trai bước đi giữa phong cảnh bờ nước, cơ thể như được dựng từ những mảng màu chắc nịch. Cézanne không chú tâm vào chi tiết mà vào khối và cấu trúc. Lối nhìn ấy mở đường cho Lập thể, nên Picasso gọi ông là \"cha của tất cả chúng ta\".",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Paul_C%C3%A9zanne_-_Le_Grand_Baigneur_-_Google_Art_Project.jpg/1920px-Paul_C%C3%A9zanne_-_Le_Grand_Baigneur_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Le_Grand_Baigneur_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Hy vọng II",
+      "meta": "Gustav Klimt · sơn dầu, vàng và bạch kim · 1907–1908",
+      "desc": "Một người phụ nữ mang thai cúi đầu trong chiếc áo choàng dát vàng lấp lánh, nhưng nép bên bụng cô là một chiếc đầu lâu. Bên dưới, ba người phụ nữ khác cúi mình như cầu nguyện. Klimt đặt sự sống và cái chết sát cạnh nhau trong cùng một lớp hoa văn rực rỡ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Gustav_Klimt_-_Hope%2C_II_-_Google_Art_Project.jpg/1920px-Gustav_Klimt_-_Hope%2C_II_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustav_Klimt_-_Hope,_II_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Thành phố trỗi dậy",
+      "meta": "Umberto Boccioni · sơn dầu · 1910",
+      "desc": "Con ngựa đỏ khổng lồ lao về phía trước, những người thợ gồng mình kéo nó giữa công trường đang mọc lên. Đây là tuyên ngôn bằng hình của chủ nghĩa Vị lai Ý: tôn thờ tốc độ, máy móc và thành phố hiện đại. Boccioni mất năm 1916 khi mới 33 tuổi, sau cú ngã ngựa trong lúc huấn luyện quân sự.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/The_City_Rises_by_Umberto_Boccioni_1910.jpg/1920px-The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Bố cục Tuyệt đối: Trắng trên trắng",
+      "meta": "Kazimir Malevich · sơn dầu · 1918",
+      "desc": "Một hình vuông trắng hơi nghiêng trên nền trắng: không gì hơn. Malevich muốn hội họa thoát khỏi việc mô tả đồ vật để chỉ còn \"cảm thức thuần túy\", trường phái ông gọi là Tuyệt đối (Suprematism). Nhìn gần sẽ thấy hai sắc trắng khác nhau, một ngả ấm, một ngả lạnh.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/56/Kazimir_Malevich_-_%27Suprematist_Composition-_White_on_White%27%2C_oil_on_canvas%2C_1918%2C_Museum_of_Modern_Art.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich_-_'Suprematist_Composition-_White_on_White',_oil_on_canvas,_1918,_Museum_of_Modern_Art.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Broadway Boogie Woogie",
+      "meta": "Piet Mondrian · sơn dầu · 1942–1943",
+      "desc": "Chuyển tới New York năm 1940, Mondrian mê mẩn lưới phố Manhattan và nhạc jazz boogie-woogie. Thay vì những đường kẻ đen quen thuộc, ông dùng các dải ô vuông vàng, đỏ, xanh nhấp nháy như đèn giao thông và nhịp piano. Đây là một trong những bức tranh cuối cùng ông hoàn thành.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg/1920px-Piet_Mondrian%2C_1942_-_Broadway_Boogie_Woogie.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian,_1942_-_Broadway_Boogie_Woogie.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Cỗ máy hót líu lo",
+      "meta": "Paul Klee · màu nước, mực và kỹ thuật in chuyển dầu · 1922",
+      "desc": "Bốn chú chim mảnh như nét bút đậu trên một sợi dây nối với tay quay. Quay tay là chúng hót? Hay đó là cái bẫy dụ người tới gần? Klee vừa dí dỏm vừa ám ảnh, chế giễu niềm tin rằng máy móc có thể tạo ra cả tiếng chim.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Paul-klee-twittering-machine-1.jpg/1920px-Paul-klee-twittering-machine-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg",
+      "credit": "Nguồn: Wikimedia Commons · CC0"
+    },
+    {
+      "title_vi": "Chân dung Félix Fénéon",
+      "meta": "Paul Signac · sơn dầu · 1890",
+      "desc": "Nhà phê bình Fénéon, người đặt ra tên gọi \"Tân Ấn tượng\", đứng nghiêng cầm bông hoa trước một phông nền xoáy tròn đủ màu như kính vạn hoa. Signac chấm từng điểm màu nhỏ theo lối của Seurat. Tên đầy đủ của bức tranh dài tới gần ba mươi chữ, như một lời đùa giữa hai người bạn.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg/1920px-Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Signac_-_Portrait_de_F%C3%A9lix_F%C3%A9n%C3%A9on.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chiều tối ở Honfleur",
+      "meta": "Georges Seurat · sơn dầu trên toan, khung gỗ vẽ màu · 1886",
+      "desc": "Bãi biển lúc chạng vạng được dựng hoàn toàn bằng những chấm màu li ti, kỹ thuật Seurat gọi là \"chấm điểm\". Đứng xa, các chấm hòa thành ánh sáng dịu; đứng gần, chúng tách ra như hạt cát. Seurat còn tự chấm màu lên cả khung gỗ để tranh không bị đứt khỏi viền.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Georges-Pierre_Seurat_-_Honfleur%2C_un_soir%2C_embouchure_de_la_Seine_-_Google_Art_Project.jpg/1920px-Georges-Pierre_Seurat_-_Honfleur%2C_un_soir%2C_embouchure_de_la_Seine_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges-Pierre_Seurat_-_Honfleur,_un_soir,_embouchure_de_la_Seine_-_Google_Art_Project.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chân dung Joseph Roulin",
+      "meta": "Vincent van Gogh · sơn dầu · 1889",
+      "desc": "Roulin là người đưa thư ở Arles và là một trong số ít bạn thân của Van Gogh. Ông vẽ cả gia đình Roulin nhiều lần, như một cách cảm ơn tình bạn. Bộ râu xoăn nổi bật trên nền hoa lá rực rỡ như giấy dán tường.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/WLA_moma_Vincent_van_Gogh_Portrait_of_Joseph_Roulin_1889.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Vincent_van_Gogh_Portrait_of_Joseph_Roulin_1889.jpg",
+      "credit": "Ảnh: shooting_brooklyn (Wikipedia Loves Art, MoMA 2009) · CC BY-SA 2.5 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Rặng ô liu",
+      "meta": "Vincent van Gogh · sơn dầu · 1889",
+      "desc": "Vẽ ở Saint-Rémy, cùng mùa hè với \"Đêm đầy sao\". Những thân ô liu xoắn vặn và các nét cọ uốn lượn khiến cả mặt đất, bầu trời như đang chuyển động. Van Gogh vẽ vườn ô liu khoảng mười lăm lần trong thời gian ở trại an dưỡng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/WLA_moma_Vincent_van_Gogh_The_Olive_Trees_1889.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Vincent_van_Gogh_The_Olive_Trees_1889.jpg",
+      "credit": "Ảnh: shooting_brooklyn (Wikipedia Loves Art, MoMA 2009) · CC BY-SA 2.5 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Château Noir",
+      "meta": "Paul Cézanne · sơn dầu · 1903–1904",
+      "desc": "Ngôi nhà bỏ hoang trong rừng gần Aix-en-Provence là đề tài Cézanne vẽ đi vẽ lại những năm cuối đời. Cây cối và tường đá được dựng bằng những mảng màu lục và vàng đất chồng lên nhau như ghép gạch. Lối vẽ ấy dẫn thẳng tới hội họa Lập thể.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/WLA_moma_Paul_Czanne_Chteau_Noir.jpg/1920px-WLA_moma_Paul_Czanne_Chteau_Noir.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Paul_Czanne_Chteau_Noir.jpg",
+      "credit": "Ảnh: Stephen_Sandoval (Wikipedia Loves Art, MoMA 2009) · CC BY 2.5 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Cơn bão",
+      "meta": "Edvard Munch · sơn dầu · 1893",
+      "desc": "Đêm giông ở làng biển Åsgårdstrand, Na Uy: những người phụ nữ áo trắng đứng tụm lại, có người đưa tay bịt tai. Ngôi nhà sáng đèn và hàng cây oằn mình trong gió. Munch vẽ bức này cùng năm với bức \"Tiếng thét\" nổi tiếng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Edvard_Munch_-_The_storm_%281893%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_storm_(1893).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Người phụ nữ gánh nước",
+      "meta": "Kazimir Malevich · sơn dầu · 1912",
+      "desc": "Một người phụ nữ nông thôn Nga gánh hai thùng nước, nhưng cơ thể bà đã thành những khối trụ, khối nón bằng kim loại. Malevich trộn Lập thể của Pháp với Vị lai của Ý thành một phong cách riêng. Chỉ vài năm sau, ông bỏ hẳn hình người để vẽ những hình vuông thuần túy.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Woman_with_Pails_%28Malevich%2C_1912%29.jpg/1920px-Woman_with_Pails_%28Malevich%2C_1912%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Woman_with_Pails_(Malevich,_1912).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Xưởng vẽ đỏ",
+      "meta": "Henri Matisse · sơn dầu · 1911",
+      "desc": "Matisse sơn kín cả xưởng vẽ của mình bằng một màu đỏ, xóa mất ranh giới giữa sàn và tường. Chỉ còn những bức tranh, tượng và đồ vật của chính ông nổi lên như được vẽ bằng nét viền. Bức tranh từng không ai mua suốt nhiều năm, nay là một biểu tượng của MoMA.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/L%27Atelier_rouge%2C_par_Henri_Matisse.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27Atelier_rouge,_par_Henri_Matisse.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Trạng thái tâm hồn: Những lời từ biệt",
+      "meta": "Umberto Boccioni · sơn dầu · 1911",
+      "desc": "Một sân ga, đầu tàu phun khói và những người ôm nhau từ biệt. Boccioni không vẽ cảnh vật mà vẽ cảm xúc: các đường cong là vòng tay, các đường xiên là sự vội vã. Bức tranh nằm trong bộ ba về những người ra đi và những người ở lại.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Boccioni_-_States_of_Mind_The_Farewells%2C_1911.jpg/1920px-Boccioni_-_States_of_Mind_The_Farewells%2C_1911.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Boccioni_-_States_of_Mind_The_Farewells,_1911.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Sức động của cầu thủ bóng đá",
+      "meta": "Umberto Boccioni · sơn dầu · 1913",
+      "desc": "Không thấy rõ cầu thủ hay quả bóng, chỉ thấy những mảng màu bung ra như một cú sút. Các họa sĩ Vị lai muốn vẽ chính chuyển động và tốc độ, thứ mà hội họa trước đó chỉ có thể đứng yên để ghi lại. Boccioni gọi đó là \"sức động\".",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg/1920px-WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Umberto_Boccioni_Dynamism_of_a_Soccer_Player_1913.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Cửa cảng Port-en-Bessin",
+      "meta": "Georges Seurat · sơn dầu · 1888",
+      "desc": "Mặt nước, bờ cỏ và những cánh buồm xa đều được dựng bằng các chấm màu nhỏ. Bóng mây trôi in thành những mảng sẫm trên đồng cỏ phía trước. Seurat thường ra bờ biển Normandy vào mùa hè, nói rằng để \"rửa mắt\" sau những ngày trong xưởng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Georges_Seurat_-_Port-en-Bessin_-_Entrance_to_the_Harbor.jpg/1920px-Georges_Seurat_-_Port-en-Bessin_-_Entrance_to_the_Harbor.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_Port-en-Bessin_-_Entrance_to_the_Harbor.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Chiều tối ở Grandcamp",
+      "meta": "Georges Seurat · sơn dầu · 1885",
+      "desc": "Biển chiều lặng gió, vài cánh buồm nhỏ và bờ đê lấm tấm cỏ. Ban đầu Seurat vẽ bức này theo lối thông thường, rồi vài năm sau mới thêm các chấm màu và một đường viền vẽ quanh tranh. Cả bức chỉ có ánh sáng và sự tĩnh lặng.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/WLA_moma_Grandcamp_Evening_by_Georges-Pierre_Seurat.jpg/1920px-WLA_moma_Grandcamp_Evening_by_Georges-Pierre_Seurat.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Grandcamp_Evening_by_Georges-Pierre_Seurat.jpg",
+      "credit": "Ảnh: Opal_Art_Seekers_4 (Wikipedia Loves Art, MoMA 2009) · CC BY 2.5 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Cây cầu Nhật Bản",
+      "meta": "Claude Monet · sơn dầu · khoảng 1920–1922",
+      "desc": "Cây cầu gỗ trong vườn Giverny mà Monet từng vẽ thật rõ ràng, nay chìm trong những mảng đỏ, vàng, nâu dày đặc. Lúc ấy mắt ông bị đục thủy tinh thể, màu sắc ông nhìn thấy đã khác đi. Nhiều người xem đây là bước đệm cho hội họa trừu tượng sau này.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/WLA_moma_Claude_Monet_The_Japanese_Footbridge_1.jpg/1920px-WLA_moma_Claude_Monet_The_Japanese_Footbridge_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Claude_Monet_The_Japanese_Footbridge_1.jpg",
+      "credit": "Ảnh: Stephen_Sandoval (Wikipedia Loves Art, MoMA 2009) · CC BY 2.5 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Tôi lại thấy trong ký ức nàng Udnie yêu dấu",
+      "meta": "Francis Picabia · sơn dầu · 1914",
+      "desc": "Năm 1913, trên chuyến tàu sang New York, Picabia say mê ngắm một nữ vũ công múa trên boong. Một năm sau, ông vẽ lại kỷ niệm ấy không bằng hình người mà bằng những đường cong, ống, cánh hoa như các bộ phận máy. Cái tên dài như một câu thơ.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Francis_Picabia%2C_I_See_Again_in_Francis_Picabia%2C_I_See_Again_in_Memory_My_Dear_UdnieMemory_My_Dear_Udnie_%2850393148463%29.jpg/1920px-Francis_Picabia%2C_I_See_Again_in_Francis_Picabia%2C_I_See_Again_in_Memory_My_Dear_UdnieMemory_My_Dear_Udnie_%2850393148463%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Francis_Picabia,_I_See_Again_in_Francis_Picabia,_I_See_Again_in_Memory_My_Dear_UdnieMemory_My_Dear_Udnie_(50393148463).jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    }
+  ]
+}

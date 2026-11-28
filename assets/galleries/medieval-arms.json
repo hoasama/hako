@@ -1,0 +1,201 @@
+{
+  "gallery_id": "medieval-arms",
+  "title_vi": "Vũ khí trung cổ",
+  "title_en": "Medieval Arms & Armor",
+  "source": "Wikimedia Commons · CC0 và phạm vi công cộng",
+  "intro_vi": "Từ thanh kiếm Viking đến thanh kiếm rapier của quý ông thời Phục hưng, gian phòng này đi qua bảy thế kỷ chiến trận. Bạn sẽ gặp hiệp sĩ châu Âu, kỵ binh Hồi giáo và samurai Nhật Bản, cùng những người thợ rèn biến thép thành nghệ thuật.",
+  "items": [
+    {
+      "title_vi": "Kiếm Viking",
+      "meta": "Sắt và đồng · Scandinavia · thế kỷ 10",
+      "desc": "Với người Viking, một thanh kiếm tốt là gia tài: nó được đặt tên, truyền từ cha sang con và chôn theo chủ. Lưỡi kiếm hai cạnh, dài và thẳng, dùng một tay kèm khiên tròn. Rèn được thép tốt thời ấy rất khó, nên chỉ người giàu mới sở hữu kiếm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Sword_MET_DT758.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sword_MET_DT758.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Thảm thêu Bayeux",
+      "meta": "Len thêu trên vải lanh · Anh hoặc Normandy · khoảng 1070–1080",
+      "desc": "Dải vải thêu dài gần 70 mét kể lại cuộc chinh phục nước Anh của người Norman năm 1066 như một cuốn truyện tranh. Cảnh này là lúc Công tước William hô hào các hiệp sĩ trước trận Hastings. Áo giáp lưới, khiên hình giọt nước và mũ có thanh che mũi hiện lên rõ từng chi tiết.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bayeux_Tapestry_Scene_51_%28cropped%292.jpg/1920px-Bayeux_Tapestry_Scene_51_%28cropped%292.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_Scene_51_(cropped)2.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Quân cờ hiệp sĩ Lewis",
+      "meta": "Ngà hải mã · có lẽ làm ở Na Uy · khoảng 1150–1200 · Bảo tàng Anh",
+      "desc": "Năm 1831, gần một trăm quân cờ được tìm thấy trên đảo Lewis ở Scotland. Chàng hiệp sĩ cưỡi con ngựa lùn mập, tay cầm giáo và khiên, mặt nghiêm nghị đến buồn cười. Quân cờ cho thấy hiệp sĩ thế kỷ 12 trang bị ra sao: mũ sắt, khiên dài và giáo.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Knight%2C_Lewis_Chessmen%2C_British_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Knight,_Lewis_Chessmen,_British_Museum.jpg",
+      "credit": "Ảnh: Rob Roy · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Kinh Thánh Maciejowski",
+      "meta": "Tranh minh họa sách · Paris · khoảng 1250 · Thư viện Morgan",
+      "desc": "Cuốn sách tranh này kể chuyện Cựu Ước, nhưng các chiến binh lại mặc giáp và cầm vũ khí của hiệp sĩ Pháp thế kỷ 13. Nhờ vậy nó thành tài liệu quý về chiến tranh thời Trung cổ: kiếm, rìu, nỏ, máy bắn đá đều được vẽ tỉ mỉ. Người ta cho rằng sách được làm cho vua Louis IX.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._28v.jpg/1920px-Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._28v.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638,_fol._28v.jpg",
+      "credit": "Nguồn: Wikimedia Commons · Phạm vi công cộng"
+    },
+    {
+      "title_vi": "Giáp samurai ō-yoroi",
+      "meta": "Sắt, da sơn mài, dây lụa · Nhật Bản · đầu thế kỷ 14",
+      "desc": "Bộ giáp \"lớn\" dành cho samurai cưỡi ngựa bắn cung. Hàng trăm miếng vảy sắt và da sơn mài được kết với nhau bằng dây lụa, nên giáp vừa chắc vừa mềm. Tấm che vai rộng như hai tấm khiên, che cho người lính khi giương cung.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Armor_%28Yoroi%29_MET_DT784.jpg/1920px-Armor_%28Yoroi%29_MET_DT784.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armor_(Yoroi)_MET_DT784.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ bascinet",
+      "meta": "Thép · có lẽ từ Ý · khoảng 1325–1350",
+      "desc": "Bascinet là kiểu mũ phổ biến nhất của hiệp sĩ thế kỷ 14: chóp nhọn để mũi kiếm trượt đi, mép dưới gắn tấm lưới sắt che cổ và vai. Về sau, người ta còn gắn thêm tấm che mặt nhô ra như mõm. Chiếc mũ này đã gần 700 năm tuổi.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Bascinet_MET_29.158.44_003dec2014.jpg/1920px-Bascinet_MET_29.158.44_003dec2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bascinet_MET_29.158.44_003dec2014.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ đấu thương",
+      "meta": "Thép · có lẽ từ Ý hoặc Pháp · khoảng 1420–1430",
+      "desc": "Chiếc mũ nặng trịch này chỉ dùng trong các cuộc đấu thương, khi hai hiệp sĩ cưỡi ngựa lao vào nhau. Mũ được bắt chặt vào áo giáp, chỉ để một khe hẹp để nhìn. Đúng lúc hai cây thương chạm nhau, hiệp sĩ ngẩng đầu lên để khe nhìn được che lại.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Tournament_Helm_MET_04.3.237_015june2015.jpg/1920px-Tournament_Helm_MET_04.3.237_015june2015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tournament_Helm_MET_04.3.237_015june2015.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ giáp armet",
+      "meta": "Thép · Ý · khoảng 1430–1440",
+      "desc": "Armet là kiểu mũ kín ôm sát đầu: hai má mũ mở ra bằng bản lề rồi khép lại phía trước cằm. Đây là một trong những chiếc armet cổ nhất còn lại. Các xưởng giáp ở Milan thời ấy nổi tiếng khắp châu Âu.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Armet_MET_DP160168.jpg/1920px-Armet_MET_DP160168.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armet_MET_DP160168.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Kiếm ral gri",
+      "meta": "Sắt · Tây Tạng hoặc Trung Quốc · thế kỷ 14–16",
+      "desc": "Tây Tạng thời trung cổ có cả một tầng lớp chiến binh, với áo giáp, mũ và kiếm riêng. \"Ral gri\" là tên tiếng Tây Tạng của thanh kiếm thẳng một lưỡi. Đây là một trong số ít vũ khí Tây Tạng cổ còn lại đến nay.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Sword_%28Ral_gri%29_MET_DP113273.jpg/1920px-Sword_%28Ral_gri%29_MET_DP113273.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sword_(Ral_gri)_MET_DP113273.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Nỏ của bá tước Ulrich V",
+      "meta": "Gỗ, sừng, thép, xương chạm · Đức · 1460",
+      "desc": "Nỏ bắn mạnh đến xuyên giáp, và người lính chẳng cần luyện tập lâu như cung thủ. Năm 1139, Giáo hội từng cấm dùng nỏ để đánh nhau giữa các tín đồ Kitô, nhưng lệnh cấm chẳng mấy ai theo. Chiếc nỏ này chạm khắc tinh xảo, mang huy hiệu của bá tước Ulrich V xứ Württemberg.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Crossbow_of_Count_Ulrich_V_of_W%C3%BCrttemberg_%281413%E2%80%931480%29_MET_DP214035.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Crossbow_of_Count_Ulrich_V_of_W%C3%BCrttemberg_(1413%E2%80%931480)_MET_DP214035.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Khiên đứng pavise",
+      "meta": "Gỗ, da, vải và sơn · Klausen (Tirol) · 1450–1475",
+      "desc": "Lên dây nỏ mất nhiều thời gian, nên lính nỏ mang theo tấm khiên lớn này. Họ dựng khiên xuống đất, nấp sau nó để nạp tên rồi ló ra bắn. Mặt khiên vẽ huy hiệu, như một tấm áp phích nhỏ giữa chiến trường.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Archer%27s_Shield_%28Pavise%29_MET_253988.jpg/1920px-Archer%27s_Shield_%28Pavise%29_MET_253988.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Archer%27s_Shield_(Pavise)_MET_253988.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Bộ giáp của Roberto da Sanseverino",
+      "meta": "Thép · Bắc Ý · khoảng 1485 · Bảo tàng Lịch sử Nghệ thuật Vienna",
+      "desc": "Bộ giáp toàn thân của một tướng đánh thuê người Ý. Ông tử trận ở Calliano năm 1487, và đối thủ thu bộ giáp làm chiến lợi phẩm. Những tấm thép uốn tròn, nhẵn bóng giúp mũi kiếm và mũi giáo trượt đi thay vì cắm vào.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/KHM_Wien_A_3_-_Armor_of_Roberto_da_Sanseverino_%28d._1487%29.jpg/1920px-KHM_Wien_A_3_-_Armor_of_Roberto_da_Sanseverino_%28d._1487%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KHM_Wien_A_3_-_Armor_of_Roberto_da_Sanseverino_(d._1487).jpg",
+      "credit": "Ảnh: Sandstein · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Giáp cho người và ngựa",
+      "meta": "Thép, đồng, da, vải · Syria, Iran, Thổ Nhĩ Kỳ · khoảng 1450–1550",
+      "desc": "Ở thế giới Hồi giáo, kỵ binh mặc giáp kết hợp lưới sắt và tấm thép, nhẹ hơn giáp châu Âu để dễ xoay trở. Con ngựa cũng được bọc giáp từ đầu đến hông. Những dòng chữ và hoa văn khắc trên thép biến bộ giáp thành một tác phẩm nghệ thuật.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Armor_for_Man_and_Horse_MET_DP153624.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armor_for_Man_and_Horse_MET_DP153624.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ sallet",
+      "meta": "Thép · Pietro Giacomo da Castello · Ý · khoảng 1510–1520",
+      "desc": "Mũ sallet có vành sau vươn dài để che gáy, dáng như chiếc mũ bảo hiểm ngày nay. Kiểu mũ này rất được ưa chuộng ở châu Âu thế kỷ 15. Chiếc mũ mang dấu của thợ giáp Pietro Giacomo da Castello.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Sallet_MET_11.89.5_005AA2015.jpg/1920px-Sallet_MET_11.89.5_005AA2015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sallet_MET_11.89.5_005AA2015.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Bộ giáp của vua Henry VIII",
+      "meta": "Thép, vàng, da · xưởng Greenwich (Anh) · 1527",
+      "desc": "Henry VIII mê đấu thương đến mức lập riêng một xưởng giáp hoàng gia ở Greenwich. Đây là bộ \"garniture\": các mảnh có thể tháo lắp để dùng cho chiến trận hay đấu thương. Hoa văn trang trí được cho là do danh họa Hans Holbein thiết kế.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Armor_Garniture%2C_Probably_of_King_Henry_VIII_of_England_%28reigned_1509%E2%80%9347%29_MET_DT753.jpg/1920px-Armor_Garniture%2C_Probably_of_King_Henry_VIII_of_England_%28reigned_1509%E2%80%9347%29_MET_DT753.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armor_Garniture,_Probably_of_King_Henry_VIII_of_England_(reigned_1509%E2%80%9347)_MET_DT753.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ burgonet của Negroli",
+      "meta": "Thép, vàng · Filippo Negroli · Milan · 1543",
+      "desc": "Filippo Negroli là thợ giáp lừng danh nhất thời Phục hưng, được vua chúa khắp châu Âu đặt hàng. Ông gò cả chiếc mũ cùng những hình dập nổi từ một tấm thép, không hàn ghép. Mũ như thế này chủ yếu để phô trương trong lễ hội, không phải để ra trận.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Burgonet_MET_DT781.jpg/1920px-Burgonet_MET_DT781.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Burgonet_MET_DT781.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Mũ giáp kín",
+      "meta": "Thép · Milan hoặc Brescia (Ý) · khoảng 1550",
+      "desc": "Chiếc mũ che kín toàn bộ đầu và mặt, chỉ chừa khe nhìn và lỗ thở. Lúc này súng hỏa mai đã lan khắp chiến trường, và thời của hiệp sĩ mặc giáp dần khép lại. Giáp đẹp như thế này về sau chủ yếu để mặc trong lễ hội và đấu thương.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Close_Helmet_MET_DP110185.jpg/1920px-Close_Helmet_MET_DP110185.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Close_Helmet_MET_DP110185.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Chùy",
+      "meta": "Thép, vàng · có lẽ từ Thổ Nhĩ Kỳ · giữa thế kỷ 16",
+      "desc": "Kiếm khó chém xuyên áo giáp, nhưng chùy có thể đập lõm cả mũ sắt. Ở đế quốc Ottoman, chùy còn là biểu tượng quyền chỉ huy. Những cạnh dọc trên đầu chùy giúp dồn lực vào một điểm.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Mace_MET_DP163743.jpg/1920px-Mace_MET_DP163743.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mace_MET_DP163743.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Giáp đầu ngựa",
+      "meta": "Thép · Thổ Nhĩ Kỳ · có lẽ thế kỷ 16",
+      "desc": "Ngựa chiến rất đắt, nên người ta che đầu ngựa bằng tấm giáp thép uốn theo hình mõm và trán. Lỗ mắt được khoét rộng để ngựa vẫn nhìn được. Hoa văn khắc trên thép cho thấy đây là ngựa của một người có địa vị.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Shaffron_%28Horse%27s_Head_Defense%29_MET_DP153619.jpg/1920px-Shaffron_%28Horse%27s_Head_Defense%29_MET_DP153619.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shaffron_(Horse%27s_Head_Defense)_MET_DP153619.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Bộ giáp của vua Henri II",
+      "meta": "Thép, vàng, bạc · có lẽ Paris · khoảng 1555",
+      "desc": "Bộ giáp phủ kín hoa văn dập nổi, hình người, thú và lá cây, theo mẫu vẽ của nhà thiết kế Étienne Delaune. Thép được nhuộm sẫm rồi dát vàng bạc nên lấp lánh như đồ trang sức. Vua Henri II mất năm 1559 vì một mũi thương đâm vào mắt trong một cuộc đấu thương.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Armor_of_Henry_II%2C_King_of_France_%28reigned_1547%E2%80%9359%29_MET_DP256960.jpg/1920px-Armor_of_Henry_II%2C_King_of_France_%28reigned_1547%E2%80%9359%29_MET_DP256960.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armor_of_Henry_II,_King_of_France_(reigned_1547%E2%80%9359)_MET_DP256960.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Kiếm tachi",
+      "meta": "Lưỡi thế kỷ 16, bao kiếm giữa thế kỷ 19 · Nhật Bản",
+      "desc": "Tachi là kiếm cong của samurai cưỡi ngựa, đeo treo bên hông với lưỡi hướng xuống đất. Lưỡi kiếm được rèn từ nhiều lớp thép gấp lại, vừa cứng vừa dẻo. Lưỡi có từ thế kỷ 16, còn bao và chuôi được làm mới ba trăm năm sau.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Blade_and_Mounting_for_a_Slung_Sword_%28Tachi%29_MET_26613.jpg/1920px-Blade_and_Mounting_for_a_Slung_Sword_%28Tachi%29_MET_26613.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Blade_and_Mounting_for_a_Slung_Sword_(Tachi)_MET_26613.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Bộ giáp của bá tước Cumberland",
+      "meta": "Thép, vàng · Jacob Halder, xưởng Greenwich · 1586",
+      "desc": "George Clifford là nhà thám hiểm, cướp biển của triều đình và là hiệp sĩ đại diện cho nữ hoàng Elizabeth I trong các cuộc đấu thương. Bộ giáp xanh thẫm dát vàng hoa hồng và hoa bách hợp. Đây là bộ giáp Greenwich nguyên vẹn nhất còn lại.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Armor_Garniture_of_George_Clifford_%281558%E2%80%931605%29%2C_Third_Earl_of_Cumberland_MET_DT754.jpg/1920px-Armor_Garniture_of_George_Clifford_%281558%E2%80%931605%29%2C_Third_Earl_of_Cumberland_MET_DT754.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armor_Garniture_of_George_Clifford_(1558%E2%80%931605),_Third_Earl_of_Cumberland_MET_DT754.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Kích halberd",
+      "meta": "Thép, gỗ · Ý · khoảng 1590–1600",
+      "desc": "Một cây giáo có lưỡi rìu, mũi nhọn và móc câu: đâm, chém và kéo kỵ binh ngã ngựa. Bộ binh Thụy Sĩ dùng kích thành từng khối dày đặc, khiến hiệp sĩ cũng phải e dè. Đến nay, đội Cận vệ Thụy Sĩ ở Vatican vẫn cầm kích trong lễ phục.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Halberd_MET_04.3.63_001june2014.jpg/1920px-Halberd_MET_04.3.63_001june2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Halberd_MET_04.3.63_001june2014.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    },
+    {
+      "title_vi": "Kiếm rapier",
+      "meta": "Thép · có lẽ từ Ý · đầu thế kỷ 17",
+      "desc": "Khi áo giáp dần biến mất khỏi chiến trường, quý ông châu Âu đeo kiếm rapier dài và mảnh bên mình hằng ngày. Lưỡi kiếm dùng để đâm hơn là chém, và cả một môn đấu kiếm ra đời quanh nó. Chuôi kiếm có những vòng thép uốn lượn để bảo vệ bàn tay.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Rapier_MET_sfrl04.3.12_223035.jpg/1920px-Rapier_MET_sfrl04.3.12_223035.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rapier_MET_sfrl04.3.12_223035.jpg",
+      "credit": "The Met Open Access · CC0 · Wikimedia Commons"
+    }
+  ]
+}

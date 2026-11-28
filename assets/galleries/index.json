@@ -5,8 +5,8 @@
       "title_vi": "Ai Cập cổ đại",
       "title_en": "Ancient Egypt",
       "subtitle_vi": "Bùa chú, trang sức và âm nhạc bên sông Nile",
-      "cover": "https://images.metmuseum.org/CRDImages/eg/web-large/DP116097.jpg",
-      "count": 12,
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/9/99/Broad_Collar_MET_DP116097.jpg",
+      "count": 24,
       "asset": "assets/galleries/ancient-egypt.json",
       "locked": false
     },
@@ -16,8 +16,18 @@
       "title_en": "Louvre Masterpieces",
       "subtitle_vi": "Mona Lisa, Vệ Nữ Milo và những báu vật Paris",
       "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1920px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg",
-      "count": 12,
+      "count": 24,
       "asset": "assets/galleries/louvre.json",
+      "locked": false
+    },
+    {
+      "id": "moma",
+      "title_vi": "Kiệt tác MoMA",
+      "title_en": "MoMA · Early Modern Art",
+      "subtitle_vi": "Buổi đầu nghệ thuật hiện đại: Van Gogh, Monet, Klimt…",
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "count": 24,
+      "asset": "assets/galleries/moma.json",
       "locked": false
     },
     {
@@ -25,30 +35,30 @@
       "title_vi": "Gốm sứ Á Đông",
       "title_en": "East Asian Ceramics",
       "subtitle_vi": "Men ngọc, sứ trắng xanh qua các triều đại",
-      "cover": "",
-      "count": 0,
-      "asset": "",
-      "locked": true
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/%E6%98%8E%E6%88%90%E5%8C%96_%E6%99%AF%E5%BE%B7%E9%8E%AE%E7%AA%AF%E9%AC%A5%E5%BD%A9%E9%9B%9E%E7%BC%B8%E6%9D%AF-Chicken_Cup_MET_1987_85_2015AT_001_%28cropped%29.jpg/1920px-%E6%98%8E%E6%88%90%E5%8C%96_%E6%99%AF%E5%BE%B7%E9%8E%AE%E7%AA%AF%E9%AC%A5%E5%BD%A9%E9%9B%9E%E7%BC%B8%E6%9D%AF-Chicken_Cup_MET_1987_85_2015AT_001_%28cropped%29.jpg",
+      "count": 24,
+      "asset": "assets/galleries/east-asian-ceramics.json",
+      "locked": false
     },
     {
       "id": "impressionism",
       "title_vi": "Trường phái Ấn tượng",
       "title_en": "Impressionism",
       "subtitle_vi": "Ánh sáng và khoảnh khắc của Monet, Degas…",
-      "cover": "",
-      "count": 0,
-      "asset": "",
-      "locked": true
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1920px-Monet_-_Impression%2C_Sunrise.jpg",
+      "count": 24,
+      "asset": "assets/galleries/impressionism.json",
+      "locked": false
     },
     {
       "id": "medieval-arms",
       "title_vi": "Vũ khí trung cổ",
       "title_en": "Medieval Arms & Armor",
       "subtitle_vi": "Giáp sắt, kiếm và nghệ thuật chiến trận",
-      "cover": "",
-      "count": 0,
-      "asset": "",
-      "locked": true
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bayeux_Tapestry_Scene_51_%28cropped%292.jpg/1920px-Bayeux_Tapestry_Scene_51_%28cropped%292.jpg",
+      "count": 24,
+      "asset": "assets/galleries/medieval-arms.json",
+      "locked": false
     }
   ]
 }
