@@ -227,6 +227,9 @@ class _ArtifactFrameState extends State<_ArtifactFrame> {
   @override
   Widget build(BuildContext context) {
     final item = widget.item;
+    // iOS 26 PWA báo sai paddingOf.bottom (72) → đọc đúng vùng home-indicator từ View (34)
+    final v = View.of(context);
+    final safeBottom = v.viewPadding.bottom / v.devicePixelRatio;
     return LayoutBuilder(builder: (context, box) {
       return Stack(children: [
         Positioned.fill(
@@ -310,8 +313,7 @@ class _ArtifactFrameState extends State<_ArtifactFrame> {
             ),
             child: ListView(
               controller: scroll,
-              padding: EdgeInsets.fromLTRB(
-                  20, 10, 20, 20 + MediaQuery.paddingOf(context).bottom),
+              padding: EdgeInsets.fromLTRB(20, 10, 20, 16 + safeBottom),
               children: [
                 Center(
                   child: Container(
