@@ -1,3 +1,4 @@
+import 'dart:ui' show ImageFilter;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show ScrollDirection;
 import '../theme.dart';
@@ -86,7 +87,6 @@ class _MainShellState extends State<MainShell> {
                 height: 56, // pill tự dựng, cao cố định — không dùng NavigationBar nên không dính safe-area PWA
                 child: DecoratedBox(
                   decoration: BoxDecoration(
-                    color: card,
                     borderRadius: BorderRadius.circular(28),
                     border: Border.all(color: line),
                     boxShadow: const [
@@ -95,13 +95,20 @@ class _MainShellState extends State<MainShell> {
                   ),
                   child: ClipRRect(
                     borderRadius: BorderRadius.circular(28),
-                    child: Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                      children: [
-                        _navIcon(Icons.museum_outlined, Icons.museum, 0),
-                        _navIcon(Icons.search, Icons.search, 1),
-                        _navIcon(Icons.favorite_border, Icons.favorite, 2),
-                      ],
+                    // kính mờ: làm mờ + phủ màu bán trong suốt → nội dung sau pill hiện lờ mờ (kiểu Instagram)
+                    child: BackdropFilter(
+                      filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
+                      child: ColoredBox(
+                        color: card.withValues(alpha: 0.55),
+                        child: Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                          children: [
+                            _navIcon(Icons.museum_outlined, Icons.museum, 0),
+                            _navIcon(Icons.search, Icons.search, 1),
+                            _navIcon(Icons.favorite_border, Icons.favorite, 2),
+                          ],
+                        ),
+                      ),
                     ),
                   ),
                 ),
