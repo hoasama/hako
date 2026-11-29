@@ -1,3 +1,4 @@
+import 'dart:ui' show ImageFilter;
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:go_router/go_router.dart';
@@ -37,6 +38,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.transparent, // để ảnh nền phủ kín hiện xuyên qua
       body: FutureBuilder<List<GalleryInfo>>(
         future: _rooms,
         builder: (context, snap) {
@@ -49,7 +51,14 @@ class _HomeScreenState extends State<HomeScreen> {
           }
           final rooms = snap.data!;
           final cont = _continue(rooms);
-          return CustomScrollView(slivers: [
+          final cover = rooms.isEmpty
+              ? ''
+              : rooms
+                  .firstWhere((r) => r.cover.isNotEmpty, orElse: () => rooms.first)
+                  .cover;
+          return Stack(children: [
+            if (cover.isNotEmpty) Positioned.fill(child: _Backdrop(cover: cover)),
+            CustomScrollView(slivers: [
             const SliverToBoxAdapter(child: _Header()),
             if (cont != null)
               SliverToBoxAdapter(
@@ -64,10 +73,32 @@ class _HomeScreenState extends State<HomeScreen> {
                 itemBuilder: (_, i) => _RoomCard(info: rooms[i], onOpen: _open),
               ),
             ),
+          ]),
           ]);
         },
       ),
     );
+  }
+}
+
+/// Ảnh nền phủ kín màn Home: cover phòng, làm mờ mạnh + phủ tối để thẻ/chữ vẫn rõ.
+class _Backdrop extends StatelessWidget {
+  final String cover;
+  const _Backdrop({required this.cover});
+
+  @override
+  Widget build(BuildContext context) {
+    return Stack(fit: StackFit.expand, children: [
+      ImageFiltered(
+        imageFilter: ImageFilter.blur(sigmaX: 24, sigmaY: 24),
+        child: CachedNetworkImage(
+          imageUrl: cover,
+          fit: BoxFit.cover,
+          errorWidget: (_, __, ___) => const SizedBox(),
+        ),
+      ),
+      ColoredBox(color: wall.withValues(alpha: 0.62)),
+    ]);
   }
 }
 
