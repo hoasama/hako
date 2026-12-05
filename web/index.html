@@ -22,7 +22,12 @@
 
   <!-- khớp nền app (wall #1A1715) để vùng status bar / safe area không bị trắng -->
   <meta name="theme-color" content="#1A1715">
-  <style>html,body{margin:0;background-color:#1A1715;}</style>
+  <!-- 100dvh + host cao đầy màn hình: ép canvas Flutter phủ cả vùng home-indicator (iOS PWA) -->
+  <style>
+    html,body{margin:0;padding:0;height:100%;background-color:#1A1715;}
+    body{min-height:100dvh;}
+    flutter-view,flt-glass-pane{height:100dvh !important;}
+  </style>
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
