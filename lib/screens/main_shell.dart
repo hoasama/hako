@@ -5,6 +5,7 @@ import '../theme.dart';
 import 'home_screen.dart';
 import 'search_screen.dart';
 import 'favorites_screen.dart';
+import 'map_screen.dart';
 
 /// Khung chính: thanh điều hướng dưới giữ 3 mục — Phòng / Tìm / Đã thích.
 class MainShell extends StatefulWidget {
@@ -67,6 +68,7 @@ class _MainShellState extends State<MainShell> {
           const HomeScreen(),
           const SearchScreen(),
           KeyedSubtree(key: _favKey, child: const FavoritesScreen()),
+          const MapScreen(),
         ]),
       ),
       // pill nổi nhỏ gọn, sát đáy kiểu Instagram
@@ -83,7 +85,7 @@ class _MainShellState extends State<MainShell> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               SizedBox(
-                width: 250,
+                width: 300,
                 height: 56, // pill tự dựng, cao cố định — không dùng NavigationBar nên không dính safe-area PWA
                 child: DecoratedBox(
                   decoration: BoxDecoration(
@@ -106,6 +108,7 @@ class _MainShellState extends State<MainShell> {
                             _navIcon(Icons.museum_outlined, Icons.museum, 0),
                             _navIcon(Icons.search, Icons.search, 1),
                             _navIcon(Icons.favorite_border, Icons.favorite, 2),
+                            _navIcon(Icons.public_outlined, Icons.public, 3),
                           ],
                         ),
                       ),
