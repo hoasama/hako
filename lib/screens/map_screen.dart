@@ -91,12 +91,17 @@ class _MapScreenState extends State<MapScreen> {
               initialZoom: 1.6,
               minZoom: 1,
               maxZoom: 8,
+              // bỏ xoay/nghiêng (vô dụng cho bản đồ chấm, dễ lỡ tay); giữ kéo + chụm zoom.
+              interactionOptions:
+                  InteractionOptions(flags: InteractiveFlag.all & ~InteractiveFlag.rotate),
             ),
             children: [
               TileLayer(
                 // OSM: miễn phí, không cần API key, có gửi CORS (bắt buộc cho web/CanvasKit).
                 urlTemplate: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
                 userAgentPackageName: 'com.example.hako_app',
+                // màn điện thoại nét cao: lấy ô zoom cao hơn rồi thu nhỏ → đỡ mờ khi zoom.
+                retinaMode: RetinaMode.isHighDensity(context),
                 // đảo màu để bản đồ sáng của OSM thành tối, hợp nền tường #1A1715.
                 tileBuilder: (context, tileWidget, tile) => ColorFiltered(
                   colorFilter: const ColorFilter.matrix([
