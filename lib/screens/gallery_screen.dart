@@ -300,7 +300,7 @@ class _ArtifactFrameState extends State<_ArtifactFrame> {
         DraggableScrollableSheet(
           initialChildSize: _sheetMin,
           minChildSize: _sheetMin,
-          maxChildSize: 0.92,
+          maxChildSize: 0.84, // dừng dưới thanh tiêu đề (← / tên phòng) để chữ không đè nhau
           snap: true,
           builder: (_, scroll) => Container(
             decoration: const BoxDecoration(
