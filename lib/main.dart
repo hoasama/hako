@@ -1,5 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:device_preview/device_preview.dart';
+import 'package:flutter/foundation.dart' show kReleaseMode;
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 import 'data/prefs.dart';
@@ -18,7 +20,10 @@ Future<void> main() async {
     statusBarBrightness: Brightness.dark,
     systemNavigationBarColor: Colors.transparent,
   ));
-  runApp(const HakoApp());
+  runApp(DevicePreview(
+    enabled: !kReleaseMode, // xem app trên nhiều máy; tắt hẳn ở release
+    builder: (_) => const HakoApp(),
+  ));
 }
 
 final _router = GoRouter(
@@ -53,6 +58,8 @@ class HakoApp extends StatelessWidget {
     return MaterialApp.router(
       title: 'Hako',
       debugShowCheckedModeBanner: false,
+      locale: DevicePreview.locale(context),
+      builder: DevicePreview.appBuilder,
       scrollBehavior: _AppScrollBehavior(),
       routerConfig: _router,
       theme: ThemeData(
