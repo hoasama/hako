@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:go_router/go_router.dart';
 import '../data/gallery_repo.dart';
 import '../data/prefs.dart';
 import '../models/gallery.dart';
@@ -112,7 +113,9 @@ class _TopBar extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           IconButton(
             icon: const Icon(Icons.arrow_back, color: ink),
-            onPressed: () => Navigator.of(context).pop(),
+            // mở thẳng từ link thì không có trang nào phía sau → về Home thay vì pop
+            onPressed: () =>
+                context.canPop() ? context.pop() : context.go('/'),
           ),
           Column(
               mainAxisSize: MainAxisSize
