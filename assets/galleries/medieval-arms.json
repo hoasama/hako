@@ -4,6 +4,16 @@
   "title_en": "Medieval Arms & Armor",
   "source": "Wikimedia Commons · CC0 và phạm vi công cộng",
   "intro_vi": "Từ thanh kiếm Viking đến thanh kiếm rapier của quý ông thời Phục hưng, gian phòng này đi qua bảy thế kỷ chiến trận. Bạn sẽ gặp hiệp sĩ châu Âu, kỵ binh Hồi giáo và samurai Nhật Bản, cùng những người thợ rèn biến thép thành nghệ thuật.",
+  "panorama": {
+    "title_vi": "Sân trong lâu đài Inverlochy (thế kỷ 13), Scotland",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Inverlochy_Castle_panosphere_20211023.jpg/3840px-Inverlochy_Castle_panosphere_20211023.jpg",
+    "credit": "Ảnh: Daniel Kraft · CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0) · Wikimedia Commons"
+  },
+  "video_360": {
+    "title_vi": "Phòng vũ khí và áo giáp của The Met",
+    "url": "https://www.youtube.com/watch?v=JydrKFwSFkE",
+    "credit": "Video 360° của The Met (The Met 360° Project) · xem trên YouTube"
+  },
   "items": [
     {
       "title_vi": "Kiếm Viking",

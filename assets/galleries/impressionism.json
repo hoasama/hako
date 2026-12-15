@@ -4,6 +4,16 @@
   "title_en": "Impressionism",
   "source": "Wikimedia Commons · Phạm vi công cộng",
   "intro_vi": "Paris những năm 1870: một nhóm họa sĩ bị các phòng triển lãm chính thống từ chối đã tự mở triển lãm riêng. Họ mang giá vẽ ra ngoài trời để bắt lấy ánh sáng, và vẽ cuộc sống thường ngày quanh mình: nhà ga, quán rượu, vũ hội, phố mưa. Gian phòng này gom hai mươi bốn tác phẩm của Monet, Renoir, Degas cùng những người bạn của họ.",
+  "panorama": {
+    "title_vi": "Bờ sông Seine · Square du Vert-Galant, Paris",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Square_du_Vert-Galant_panosphere.jpg/3840px-Square_du_Vert-Galant_panosphere.jpg",
+    "credit": "Ảnh: Daniel Kraft · CC BY-SA 3.0 (creativecommons.org/licenses/by-sa/3.0) · Wikimedia Commons"
+  },
+  "video_360": {
+    "title_vi": "Khu vườn của Monet ở Giverny",
+    "url": "https://www.youtube.com/watch?v=DjhvULZTB84",
+    "credit": "Video 360° của kênh Fotógrafo Brasileiro em Paris · xem trên YouTube"
+  },
   "items": [
     {
       "title_vi": "Ấn tượng, mặt trời mọc",
