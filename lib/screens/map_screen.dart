@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import '../data/gallery_repo.dart';
 import '../data/origins.dart';
 import '../models/gallery.dart';
+import '../models/tour.dart';
 import '../theme.dart';
 
 typedef _Hit = ({GalleryInfo room, Artifact item, int page});
@@ -19,6 +20,8 @@ class MapScreen extends StatefulWidget {
 
 class _MapScreenState extends State<MapScreen> {
   final _all = GalleryRepo.allArtifacts();
+  // tour gợi ý theo vùng; tải lỗi thì bảng chỉ không có mục gợi ý
+  final _tours = GalleryRepo.loadTours().catchError((_) => <Tour>[]);
 
   /// Gom hiện vật theo mã nơi ra đời (bỏ phòng chưa gắn nguồn gốc).
   Map<String, List<_Hit>> _group(List<_Hit> hits) {
@@ -31,8 +34,10 @@ class _MapScreenState extends State<MapScreen> {
     return out;
   }
 
-  void _openPlace(String code, List<_Hit> items) {
+  Future<void> _openPlace(String code, List<_Hit> items) async {
     final place = placeOf(code)!;
+    final tours = toursForRegion(await _tours, code);
+    if (!mounted) return;
     showModalBottomSheet<void>(
       context: context,
       backgroundColor: card,
@@ -49,6 +54,31 @@ class _MapScreenState extends State<MapScreen> {
             Text('${items.length} hiện vật',
                 style: const TextStyle(color: accent, fontSize: 13)),
             const SizedBox(height: 8),
+            if (tours.isNotEmpty) ...[
+              const Text('TOUR GỢI Ý',
+                  style: TextStyle(color: accent, fontSize: 11, letterSpacing: 1.5)),
+              for (final t in tours)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  leading: const Icon(Icons.route_outlined, color: accent),
+                  title: Text(t.titleVi,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: ink, fontSize: 15)),
+                  subtitle: Text('${t.stops.length} điểm dừng · ${t.subtitleVi}',
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: muted, fontSize: 12.5)),
+                  trailing: const Icon(Icons.chevron_right, color: muted, size: 20),
+                  onTap: () {
+                    Navigator.of(context).pop();
+                    context.push('/tour/${t.id}');
+                  },
+                ),
+              const Divider(color: line, height: 20),
+              const Text('HIỆN VẬT',
+                  style: TextStyle(color: accent, fontSize: 11, letterSpacing: 1.5)),
+            ],
             for (final h in items)
               ListTile(
                 contentPadding: EdgeInsets.zero,

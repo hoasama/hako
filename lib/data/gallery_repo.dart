@@ -3,6 +3,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:http/http.dart' as http;
 import 'prefs.dart';
 import '../models/gallery.dart';
+import '../models/tour.dart';
 
 /// Đọc dữ liệu phòng từ repo hako-data (qua jsDelivr): sửa JSON trên repo là cập nhật,
 /// không cần build lại app. Mất mạng thì dùng cache, chưa có cache thì dùng asset gói sẵn.
@@ -60,5 +61,28 @@ class GalleryRepo {
       }
     }
     return out;
+  }
+
+  /// Danh sách tour theo chủ đề (tours.json, đặt cạnh index.json, cũng lấy từ hako-data).
+  static Future<List<Tour>> loadTours() async =>
+      Tour.listFromJson(jsonDecode(await _load('assets/galleries/tours.json')));
+
+  static Future<Tour?> tourById(String id) async {
+    for (final t in await loadTours()) {
+      if (t.id == id) return t;
+    }
+    return null;
+  }
+
+  /// Nạp các phòng tour đi qua (mỗi phòng 1 lần) rồi ghép thành các bước có hiện vật thật.
+  static Future<List<TourStop>> loadTourStops(Tour tour) async {
+    final rooms = {for (final r in await loadIndex()) r.id: r};
+    final galleries = <String, Gallery>{};
+    for (final id in tour.stops.map((s) => s.room).toSet()) {
+      final r = rooms[id];
+      if (r == null || r.locked || r.asset.isEmpty) continue;
+      galleries[id] = await loadGallery(r.asset);
+    }
+    return resolveTour(tour, rooms, galleries);
   }
 }

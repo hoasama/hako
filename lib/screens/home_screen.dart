@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import '../data/gallery_repo.dart';
 import '../data/prefs.dart';
 import '../models/gallery.dart';
+import '../models/tour.dart';
 import '../theme.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -15,11 +16,18 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   final _rooms = GalleryRepo.loadIndex();
+  // lỗi tải tour không làm hỏng danh sách phòng: mục tour chỉ ẩn đi
+  final _tours = GalleryRepo.loadTours().catchError((_) => <Tour>[]);
 
   // vào phòng rồi quay lại → vẽ lại để cập nhật "đã xem" và bộ sưu tập
   Future<void> _open(String id) async {
     await context.push('/gallery/$id');
     if (mounted) setState(() {});
+  }
+
+  Future<void> _openTour(String id) async {
+    await context.push('/tour/$id');
+    if (mounted) setState(() {}); // cập nhật tiến độ tour
   }
 
   /// Phòng mở gần nhất còn đang xem dở (trang > 0), để gợi ý "Tiếp tục dạo".
@@ -55,6 +63,21 @@ class _HomeScreenState extends State<HomeScreen> {
               SliverToBoxAdapter(
                 child: _ContinueCard(
                     info: cont.$1, page: cont.$2, onOpen: _open)),
+            SliverToBoxAdapter(
+              child: FutureBuilder<List<Tour>>(
+                future: _tours,
+                builder: (_, t) => (t.data?.isEmpty ?? true)
+                    ? const SizedBox()
+                    : _TourStrip(tours: t.data!, onOpen: _openTour),
+              ),
+            ),
+            const SliverToBoxAdapter(
+              child: Padding(
+                padding: EdgeInsets.fromLTRB(20, 4, 20, 10),
+                child: Text('Các phòng',
+                    style: TextStyle(color: ink, fontSize: 18)),
+              ),
+            ),
             SliverPadding(
               // đệm đáy chừa chỗ cho pill nổi (extendBody) để thẻ cuối không bị che
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 96),
@@ -90,9 +113,118 @@ class _Header extends StatelessWidget {
             ),
           ]),
           SizedBox(height: 4),
-          Text('Chọn một phòng để bắt đầu dạo',
+          Text('Chọn một tour hoặc một phòng để bắt đầu dạo',
               style: TextStyle(color: muted, fontSize: 14)),
         ]),
+      ),
+    );
+  }
+}
+
+/// Lối vào "Tour theo chủ đề": dải thẻ cuộn ngang ngay trên danh sách phòng.
+class _TourStrip extends StatelessWidget {
+  final List<Tour> tours;
+  final void Function(String id) onOpen;
+  const _TourStrip({required this.tours, required this.onOpen});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      const Padding(
+        padding: EdgeInsets.fromLTRB(20, 4, 20, 2),
+        child: Text('Tour theo chủ đề',
+            style: TextStyle(color: ink, fontSize: 18)),
+      ),
+      const Padding(
+        padding: EdgeInsets.fromLTRB(20, 0, 20, 10),
+        child: Text('Đi qua từng hiện vật theo một câu chuyện',
+            style: TextStyle(color: muted, fontSize: 13)),
+      ),
+      SizedBox(
+        height: 150,
+        child: ListView.separated(
+          scrollDirection: Axis.horizontal,
+          padding: const EdgeInsets.symmetric(horizontal: 16),
+          itemCount: tours.length,
+          separatorBuilder: (_, __) => const SizedBox(width: 12),
+          itemBuilder: (_, i) => TourCard(tour: tours[i], onOpen: onOpen),
+        ),
+      ),
+      const SizedBox(height: 18),
+    ]);
+  }
+}
+
+/// Thẻ 1 tour (dùng ở Home). Dòng dưới cùng là tiến độ đã đi.
+class TourCard extends StatelessWidget {
+  final Tour tour;
+  final void Function(String id) onOpen;
+  const TourCard({super.key, required this.tour, required this.onOpen});
+
+  String _progress() {
+    final n = tour.stops.length;
+    final step = Prefs.tourStep(tour.id);
+    if (step > 0) return 'Đang đi $step/$n · chạm để đi tiếp';
+    if (Prefs.isTourDone(tour.id)) return 'Đã đi hết $n điểm dừng ✓';
+    return '$n điểm dừng';
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () => onOpen(tour.id),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(14),
+        child: Container(
+          width: 260,
+          decoration: BoxDecoration(color: card, border: Border.all(color: line)),
+          child: Stack(fit: StackFit.expand, children: [
+            if (tour.cover.isNotEmpty)
+              CachedNetworkImage(
+                  imageUrl: tour.cover,
+                  fit: BoxFit.cover,
+                  errorWidget: (_, __, ___) => const SizedBox()),
+            const DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.bottomCenter,
+                  end: Alignment.topCenter,
+                  colors: [Color(0xF0000000), Color(0x22000000)],
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.all(14),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.end,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Row(children: [
+                    Icon(Icons.route_outlined, color: accent, size: 14),
+                    SizedBox(width: 4),
+                    Text('TOUR',
+                        style: TextStyle(
+                            color: accent, fontSize: 10, letterSpacing: 1.5)),
+                  ]),
+                  const SizedBox(height: 4),
+                  Text(tour.titleVi,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                          color: ink,
+                          fontSize: 16,
+                          height: 1.25,
+                          fontWeight: FontWeight.w600)),
+                  const SizedBox(height: 6),
+                  Text(_progress(),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(color: muted, fontSize: 12)),
+                ],
+              ),
+            ),
+          ]),
+        ),
       ),
     );
   }

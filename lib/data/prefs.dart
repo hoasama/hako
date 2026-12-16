@@ -40,4 +40,14 @@ class Prefs {
   static String? cachedJson(String name) => _p.getString('json/$name');
 
   static void cacheJson(String name, String body) => _p.setString('json/$name', body);
+
+  /// Bước đang dừng của tour (0 = trang mở đầu), để quay lại đi tiếp.
+  static int tourStep(String tourId) => _p.getInt('tour/$tourId') ?? 0;
+
+  static void setTourStep(String tourId, int step) => _p.setInt('tour/$tourId', step);
+
+  /// Tour đã đi hết ít nhất 1 lần.
+  static bool isTourDone(String tourId) => _p.getBool('tourDone/$tourId') ?? false;
+
+  static void markTourDone(String tourId) => _p.setBool('tourDone/$tourId', true);
 }
