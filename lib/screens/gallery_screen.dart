@@ -3,11 +3,13 @@ import 'package:flutter/services.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:go_router/go_router.dart';
 import '../data/gallery_repo.dart';
+import '../data/collections.dart';
 import '../data/prefs.dart';
 import '../models/gallery.dart';
 import 'video360_screen.dart';
 import 'panorama_screen.dart';
 import '../theme.dart';
+import '../widgets/collection_sheet.dart';
 
 /// Màn "đi dọc phòng": nạp phòng theo id rồi hiển thị PageView.
 class GalleryScreen extends StatefulWidget {
@@ -221,6 +223,17 @@ class _ArtifactFrameState extends State<ArtifactFrame> {
     setState(() => _liked = Prefs.toggleLike(widget.item.url));
   }
 
+  // đang nằm trong ít nhất 1 bộ sưu tập tự đặt tên
+  late bool _saved = Collections.containing(widget.item.url).isNotEmpty;
+
+  Future<void> _saveToCollection() async {
+    await showCollectionSheet(context, widget.item);
+    if (mounted) {
+      setState(() =>
+          _saved = Collections.containing(widget.item.url).isNotEmpty);
+    }
+  }
+
   // chạm đúp kiểu Instagram: chỉ thả tim, không bỏ tim
   void _doubleTapLike() {
     if (!_liked) _toggleLike();
@@ -335,12 +348,19 @@ class _ArtifactFrameState extends State<ArtifactFrame> {
                             color: ink, fontSize: 18, height: 1.3)),
                   ),
                   IconButton(
-                    tooltip:
-                        _liked ? 'Bỏ khỏi bộ sưu tập' : 'Thêm vào bộ sưu tập',
+                    tooltip: _liked ? 'Bỏ thích' : 'Thích',
                     visualDensity: VisualDensity.compact,
                     icon: Icon(_liked ? Icons.favorite : Icons.favorite_border,
                         color: _liked ? const Color(0xFFE0604F) : muted),
                     onPressed: _toggleLike,
+                  ),
+                  IconButton(
+                    tooltip: 'Lưu vào bộ sưu tập',
+                    visualDensity: VisualDensity.compact,
+                    icon: Icon(
+                        _saved ? Icons.bookmark : Icons.bookmark_border,
+                        color: _saved ? accent : muted),
+                    onPressed: _saveToCollection,
                   ),
                 ]),
                 const SizedBox(height: 4),

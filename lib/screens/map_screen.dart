@@ -7,10 +7,12 @@ import '../data/origins.dart';
 import '../models/gallery.dart';
 import '../models/tour.dart';
 import '../theme.dart';
+import 'timeline_view.dart';
 
 typedef _Hit = ({GalleryInfo room, Artifact item, int page});
 
 /// Bản đồ nguồn gốc: chấm mỗi nơi hiện vật ra đời lên bản đồ thế giới.
+/// Nút trên cùng chuyển sang Dòng thời gian: cùng các hiện vật, xếp theo niên đại.
 class MapScreen extends StatefulWidget {
   const MapScreen({super.key});
 
@@ -22,6 +24,7 @@ class _MapScreenState extends State<MapScreen> {
   final _all = GalleryRepo.allArtifacts();
   // tour gợi ý theo vùng; tải lỗi thì bảng chỉ không có mục gợi ý
   final _tours = GalleryRepo.loadTours().catchError((_) => <Tour>[]);
+  int _mode = 0; // 0 = Bản đồ, 1 = Dòng thời gian
 
   /// Gom hiện vật theo mã nơi ra đời (bỏ phòng chưa gắn nguồn gốc).
   Map<String, List<_Hit>> _group(List<_Hit> hits) {
@@ -115,7 +118,8 @@ class _MapScreenState extends State<MapScreen> {
             return const Center(child: CircularProgressIndicator(color: accent));
           }
           final groups = _group(snap.data!);
-          return FlutterMap(
+          final top = MediaQuery.of(context).padding.top;
+          final map = FlutterMap(
             options: const MapOptions(
               initialCenter: LatLng(25, 30),
               initialZoom: 1.6,
@@ -167,8 +171,73 @@ class _MapScreenState extends State<MapScreen> {
               ),
             ],
           );
+          return Stack(fit: StackFit.expand, children: [
+            // giữ cả 2 để chuyển qua lại không phải tải lại bản đồ / mất vị trí cuộn
+            IndexedStack(index: _mode, sizing: StackFit.expand, children: [
+              map,
+              TimelineView(hits: snap.data!, topInset: top + 60),
+            ]),
+            Positioned(
+              top: top + 8,
+              left: 0,
+              right: 0,
+              child: Center(
+                child: _ModeSwitch(
+                    mode: _mode, onChanged: (m) => setState(() => _mode = m)),
+              ),
+            ),
+          ]);
         },
       ),
+    );
+  }
+}
+
+/// Nút chuyển "Bản đồ / Dòng thời gian" nổi trên cùng.
+class _ModeSwitch extends StatelessWidget {
+  final int mode;
+  final ValueChanged<int> onChanged;
+  const _ModeSwitch({required this.mode, required this.onChanged});
+
+  Widget _seg(IconData icon, String label, int i) {
+    final sel = mode == i;
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: () => onChanged(i),
+      child: Container(
+        height: 36,
+        padding: const EdgeInsets.symmetric(horizontal: 14),
+        decoration: sel
+            ? BoxDecoration(
+                color: accent.withValues(alpha: 0.25),
+                borderRadius: BorderRadius.circular(18))
+            : null,
+        child: Row(mainAxisSize: MainAxisSize.min, children: [
+          Icon(icon, size: 17, color: sel ? ink : muted),
+          const SizedBox(width: 6),
+          Text(label,
+              style: TextStyle(color: sel ? ink : muted, fontSize: 13.5)),
+        ]),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.all(3),
+      decoration: BoxDecoration(
+        color: card.withValues(alpha: 0.92),
+        borderRadius: BorderRadius.circular(21),
+        border: Border.all(color: line),
+        boxShadow: const [
+          BoxShadow(color: Colors.black38, blurRadius: 12, offset: Offset(0, 3)),
+        ],
+      ),
+      child: Row(mainAxisSize: MainAxisSize.min, children: [
+        _seg(Icons.public, 'Bản đồ', 0),
+        _seg(Icons.timeline, 'Dòng thời gian', 1),
+      ]),
     );
   }
 }
