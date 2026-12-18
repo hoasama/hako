@@ -5,6 +5,7 @@ import '../data/gallery_repo.dart';
 import '../models/gallery.dart';
 import '../theme.dart';
 import '../widgets/collection_sheet.dart';
+import 'collection_picker.dart';
 import 'favorites_screen.dart' show ArtifactCell;
 
 typedef _Hit = ({GalleryInfo room, Artifact item, int page});
@@ -33,6 +34,11 @@ class _CollectionScreenState extends State<CollectionScreen> {
     if (name == null) return;
     Collections.rename(_c!.id, name);
     _reload();
+  }
+
+  Future<void> _add() async {
+    await CollectionPicker.open(context, _c!.id);
+    if (mounted) _reload();
   }
 
   Future<void> _delete() async {
@@ -102,6 +108,11 @@ class _CollectionScreenState extends State<CollectionScreen> {
             style: const TextStyle(color: ink, fontSize: 19)),
         actions: [
           if (c != null)
+            IconButton(
+                icon: const Icon(Icons.add, color: ink),
+                tooltip: 'Thêm hiện vật',
+                onPressed: _add),
+          if (c != null)
             PopupMenuButton<String>(
               icon: const Icon(Icons.more_vert, color: ink),
               color: card,
@@ -140,13 +151,18 @@ class _CollectionScreenState extends State<CollectionScreen> {
                     if (byUrl[u] case final h?) h
                 ];
                 if (hits.isEmpty) {
-                  return const Center(
+                  return Center(
                     child: Padding(
-                      padding: EdgeInsets.all(32),
-                      child: Text(
-                          'Chưa có hiện vật nào.\nTrong phòng, bấm 🔖 cạnh ♡ để lưu vào đây.',
-                          textAlign: TextAlign.center,
-                          style: TextStyle(color: muted, fontSize: 14, height: 1.5)),
+                      padding: const EdgeInsets.all(32),
+                      child: Column(mainAxisSize: MainAxisSize.min, children: [
+                        const Text(
+                            'Chưa có hiện vật nào.\nTrong phòng, bấm 🔖 cạnh ♡ để lưu vào đây.',
+                            textAlign: TextAlign.center,
+                            style: TextStyle(color: muted, fontSize: 14, height: 1.5)),
+                        const SizedBox(height: 16),
+                        FilledButton(
+                            onPressed: _add, child: const Text('Thêm hiện vật')),
+                      ]),
                     ),
                   );
                 }

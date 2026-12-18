@@ -33,8 +33,9 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
   Future<void> _create() async {
     final name = await askCollectionName(context);
     if (name == null) return;
-    Collections.create(name);
+    final c = Collections.create(name);
     _reloadCols();
+    if (c != null) await _openCollection(c);
   }
 
   Future<void> _saveTo(Artifact item) async {

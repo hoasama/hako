@@ -9,6 +9,8 @@ void main() {
 
   // Không pump HomeScreen: CachedNetworkImage cần plugin path_provider, không chạy trong test.
   test('Đọc được index và mọi phòng đã mở', () async {
+    SharedPreferences.setMockInitialValues({});
+    await Prefs.init();
     final rooms = await GalleryRepo.loadIndex();
     expect(rooms.first.titleVi, 'Ai Cập cổ đại');
     for (final r in rooms.where((r) => !r.locked)) {
@@ -43,7 +45,8 @@ void main() {
     final first = (await GalleryRepo.loadGallery(egypt.asset)).items.first;
 
     expect(Prefs.toggleLike(first.url), true);
-    expect((await GalleryRepo.loadFavorites(Prefs.likes)).items.single.url, first.url);
+    final liked = (await GalleryRepo.allArtifacts()).where((h) => Prefs.isLiked(h.item.url));
+    expect(liked.single.item.url, first.url);
     expect(Prefs.toggleLike(first.url), false);
     expect(Prefs.likes, isEmpty);
 
