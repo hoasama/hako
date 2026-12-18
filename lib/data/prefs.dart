@@ -50,4 +50,9 @@ class Prefs {
   static bool isTourDone(String tourId) => _p.getBool('tourDone/$tourId') ?? false;
 
   static void markTourDone(String tourId) => _p.setBool('tourDone/$tourId', true);
+
+  /// Các bộ sưu tập người dùng tự đặt tên (JSON, xem data/collections.dart).
+  static String? get collectionsJson => _p.getString('collections');
+
+  static void setCollectionsJson(String body) => _p.setString('collections', body);
 }

@@ -8,6 +8,7 @@ import 'data/prefs.dart';
 import 'screens/main_shell.dart';
 import 'screens/gallery_screen.dart';
 import 'screens/tour_screen.dart';
+import 'screens/collection_screen.dart';
 import 'theme.dart';
 
 Future<void> main() async {
@@ -36,6 +37,11 @@ final _router = GoRouter(
         galleryId: state.pathParameters['id']!,
         initialPage: int.tryParse(state.uri.queryParameters['page'] ?? ''),
       ),
+    ),
+    GoRoute(
+      path: '/collection/:id',
+      builder: (_, state) =>
+          CollectionScreen(collectionId: state.pathParameters['id']!),
     ),
     GoRoute(
       path: '/tour/:id',
