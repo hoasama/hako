@@ -7,6 +7,7 @@ import 'package:go_router/go_router.dart';
 import 'data/prefs.dart';
 import 'screens/main_shell.dart';
 import 'screens/gallery_screen.dart';
+import 'screens/tour_screen.dart';
 import 'theme.dart';
 
 Future<void> main() async {
@@ -34,6 +35,13 @@ final _router = GoRouter(
       builder: (_, state) => GalleryScreen(
         galleryId: state.pathParameters['id']!,
         initialPage: int.tryParse(state.uri.queryParameters['page'] ?? ''),
+      ),
+    ),
+    GoRoute(
+      path: '/tour/:id',
+      builder: (_, state) => TourScreen(
+        tourId: state.pathParameters['id']!,
+        initialStep: int.tryParse(state.uri.queryParameters['step'] ?? ''),
       ),
     ),
   ],

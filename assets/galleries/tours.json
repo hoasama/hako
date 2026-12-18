@@ -1,0 +1,163 @@
+{
+  "tours": [
+    {
+      "id": "ancient-egypt-afterlife",
+      "title_vi": "Ai Cập cổ đại: hành trình sang thế giới bên kia",
+      "subtitle_vi": "Từ gương mặt các pharaoh tới chiếc mặt nạ xác ướp",
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Mummy_Mask_MET_29I_E13AR3.jpg/1920px-Mummy_Mask_MET_29I_E13AR3.jpg",
+      "intro_vi": "Người Ai Cập dành cả đời chuẩn bị cho cái chết. Tour này đi từ những vị vua trị vì bên sông Nile, qua người ghi chép giữ chữ nghĩa, tới các nghi lễ đưa linh hồn sang thế giới bên kia.",
+      "regions": [
+        "egypt"
+      ],
+      "stops": [
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Face_of_Senwosret_III_MET_DP330253.jpg",
+          "bridge_vi": "Senwosret III hiện ra với gương mặt mệt mỏi của người cầm quyền. Vài trăm năm sau, một người phụ nữ cũng ngồi lên ngai vàng ấy."
+        },
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Seated_Statue_of_Hatshepsut_MET_21V_CAT096R3.jpg",
+          "bridge_vi": "Hatshepsut tự gọi mình là vua và cho tạc tượng nhân sư mang gương mặt bà. Nhân sư là hình mẫu quyền lực mà các pharaoh truyền nhau, như bức tượng khổng lồ sau đây."
+        },
+        {
+          "room": "louvre",
+          "url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Tanis,_Paris_alt.jpg",
+          "bridge_vi": "Muốn khắc tên lên đá, pharaoh cần những người biết chữ. Hãy gặp một người như thế, ngồi xếp bằng với cuộn giấy cói trên đùi."
+        },
+        {
+          "room": "louvre",
+          "url": "https://commons.wikimedia.org/wiki/File:Egypte_louvre_285_scribe.jpg",
+          "bridge_vi": "Chữ viết không chỉ để ghi sổ sách. Người Ai Cập còn chép thần chú lên giấy cói để dẫn đường cho người chết."
+        },
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Book_of_the_Dead_Papyrus_with_Chapters_100_and_129_MET_DP244339.jpg",
+          "bridge_vi": "Trước khi linh hồn lên đường, thân xác phải được ướp để giữ lại. Nội tạng được lấy ra và cất riêng vào những chiếc bình đặc biệt."
+        },
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Canopic_jar_of_Heriheb_MET_21.5ab_front.jpg",
+          "bridge_vi": "Thân xác đã được giữ gìn, nhưng ở thế giới bên kia vẫn còn việc phải làm. Ai sẽ cày ruộng thay người chết?"
+        },
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Shabti_and_Shabti_Coffin_MET_14.10.10abc.jpg",
+          "bridge_vi": "Đến tận thời La Mã cai trị, nghi lễ ấy vẫn còn. Điểm dừng cuối là gương mặt của một người phụ nữ sống giữa hai nền văn hóa."
+        },
+        {
+          "room": "ancient-egypt",
+          "url": "https://commons.wikimedia.org/wiki/File:Mummy_Mask_MET_29I_E13AR3.jpg"
+        }
+      ],
+      "outro_vi": "Bạn vừa đi trọn hành trình sang thế giới bên kia. Phòng Ai Cập cổ đại còn nhiều bùa chú, trang sức và nhạc cụ đang chờ."
+    },
+    {
+      "id": "ceramic-road",
+      "title_vi": "Con đường gốm sứ Á Đông",
+      "subtitle_vi": "Bảy nghìn năm đất và lửa, từ Hoàng Hà tới Hải Dương",
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Yuan_Underglaze_Blue_Jingdezhen_Porcelain_Jar.jpg/1920px-Yuan_Underglaze_Blue_Jingdezhen_Porcelain_Jar.jpg",
+      "intro_vi": "Đất sét, men và lửa đã nối Trung Hoa, Hàn Quốc, Nhật Bản và Việt Nam thành một con đường gốm. Mỗi điểm dừng là một bước tiến của nghề, hoặc một lần nghề ấy đi xa.",
+      "regions": [
+        "china",
+        "korea",
+        "japan",
+        "vietnam"
+      ],
+      "stops": [
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Yangshao_Painted_Pottery_Jar.jpg",
+          "bridge_vi": "Mấy nghìn năm sau, thợ gốm đã biết phủ men. Dưới thời Đường, men chảy loang thành ba sắc trên mình một con ngựa."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Tang_Sancai_Horse_1.jpg",
+          "bridge_vi": "Nhà Đường chuộng sắc màu rực rỡ. Đến nhà Tống, gu cung đình quay sang vẻ đẹp chỉ cần một lớp men xanh nhạt."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Clevelandart_1957.40.jpg",
+          "bridge_vi": "Men ngọc không dừng ở Trung Hoa. Bên kia biển, thợ gốm Cao Ly làm ra sắc xanh khiến cả sứ thần nhà Tống phải khen."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Maebyeong_bottle,_Korea,_Goryeo,_12th_century,_stoneware_-_National_Museum_of_Natural_History,_United_States_-_DSC00517.jpg",
+          "bridge_vi": "Trong khi đó ở Trung Hoa, coban từ Ba Tư mở ra một thời đại mới: sứ trắng vẽ lam."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Yuan_Underglaze_Blue_Jingdezhen_Porcelain_Jar.jpg",
+          "bridge_vi": "Hoa lam theo thuyền buôn lan khắp châu Á. Ở Việt Nam, làng Chu Đậu cũng vẽ lam và đưa gốm đi tận Istanbul."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:Chu_Dau_Ceramics,_15th-16th_century_(9980963293).jpg",
+          "bridge_vi": "Gốm không chỉ để buôn bán xa. Ở Nhật Bản, một thợ gốm nặn bát bằng tay cho buổi trà giản dị."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:MET_DP247421.jpg",
+          "bridge_vi": "Tinh thần thô mộc, không hoàn hảo ấy cũng có ở Hàn Quốc. Điểm cuối là chiếc hũ tròn như trăng rằm, và hơi méo."
+        },
+        {
+          "room": "east-asian-ceramics",
+          "url": "https://commons.wikimedia.org/wiki/File:White_Porcelain_Moon_Jar_(National_Treasure_No._262)_01.jpg"
+        }
+      ],
+      "outro_vi": "Bạn đã đi qua bốn nền gốm Á Đông. Phòng Gốm sứ Á Đông còn những món men Nhữ, men Quân và sứ Kutani nữa."
+    },
+    {
+      "id": "light-and-color",
+      "title_vi": "Ánh sáng và màu: từ Ấn tượng tới hiện đại",
+      "subtitle_vi": "Monet, Renoir, Seurat, Cézanne, Van Gogh",
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1920px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+      "intro_vi": "Từ những năm 1870, một nhóm họa sĩ ở Paris ra ngoài trời để vẽ ánh sáng thay vì vẽ chi tiết. Tour này đi theo họ, rồi theo những người trẻ hơn đã đẩy màu sắc đi xa hơn nữa.",
+      "regions": [
+        "france"
+      ],
+      "stops": [
+        {
+          "room": "impressionism",
+          "url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+          "bridge_vi": "Từ bến cảng mờ sương, Monet đem giá vẽ vào giữa thành phố, nơi hơi nước và khói tàu cũng là ánh sáng."
+        },
+        {
+          "room": "impressionism",
+          "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_The_Saint-Lazare_Station_-_Google_Art_Project.jpg",
+          "bridge_vi": "Thời hiện đại không chỉ có máy móc. Ở Montmartre, người Paris nhảy múa dưới những đốm nắng lọt qua kẽ lá."
+        },
+        {
+          "room": "impressionism",
+          "url": "https://commons.wikimedia.org/wiki/File:Auguste_Renoir_-_Dance_at_Le_Moulin_de_la_Galette_-_Google_Art_ProjectFXD.jpg",
+          "bridge_vi": "Renoir bắt ánh sáng bằng những nét cọ nhanh. Mười năm sau, Seurat thử làm điều đó chậm rãi, từng chấm màu một."
+        },
+        {
+          "room": "moma",
+          "url": "https://commons.wikimedia.org/wiki/File:Georges-Pierre_Seurat_-_Honfleur,_un_soir,_embouchure_de_la_Seine_-_Google_Art_Project.jpg",
+          "bridge_vi": "Seurat sắp xếp ánh sáng theo khoa học. Cézanne thì lại muốn dựng hình bằng những mảng màu chắc như khối đá."
+        },
+        {
+          "room": "moma",
+          "url": "https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne_-_Le_Grand_Baigneur_-_Google_Art_Project.jpg",
+          "bridge_vi": "Từ khối và cấu trúc, ta tới cảm xúc. Van Gogh để bầu trời cuộn xoáy theo tâm trạng của chính mình."
+        },
+        {
+          "room": "moma",
+          "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+          "bridge_vi": "Trở lại với người mở đầu tour. Những năm cuối đời, mắt Monet yếu dần, và màu sắc trong tranh ông cũng đổi khác."
+        },
+        {
+          "room": "moma",
+          "url": "https://commons.wikimedia.org/wiki/File:WLA_moma_Claude_Monet_The_Japanese_Footbridge_1.jpg",
+          "bridge_vi": "Cây cầu đã gần tan vào màu. Điểm cuối là ao súng ở Giverny, nơi mặt nước và bầu trời không còn ranh giới."
+        },
+        {
+          "room": "moma",
+          "url": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Reflections_of_Clouds_on_the_Water-Lily_Pond.jpg"
+        }
+      ],
+      "outro_vi": "Từ một chấm mặt trời cam tới ao súng dài 13 mét, bạn đã thấy ánh sáng thay đổi hội họa thế nào. Hai phòng Ấn tượng và MoMA còn nhiều tranh khác."
+    }
+  ]
+}

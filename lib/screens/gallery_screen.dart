@@ -91,7 +91,7 @@ class _GalleryScreenState extends State<GalleryScreen> {
           itemCount: total,
           itemBuilder: (_, i) => i == 0
               ? _IntroFrame(gallery: g)
-              : _ArtifactFrame(item: g.items[i - 1]),
+              : ArtifactFrame(item: g.items[i - 1]),
         ),
         _TopBar(gallery: g, page: _page),
       ]);
@@ -201,15 +201,18 @@ final _btnStyle = OutlinedButton.styleFrom(
 // Thẻ mô tả thu gọn chiếm phần này của chiều cao; vuốt lên để đọc hết.
 const _sheetMin = 0.30;
 
-class _ArtifactFrame extends StatefulWidget {
+/// 1 hiện vật: ảnh (chạm để phóng to, chạm đúp để thích) + thẻ mô tả kéo lên được.
+/// Dùng chung cho đi phòng và Tour theo chủ đề.
+class ArtifactFrame extends StatefulWidget {
   final Artifact item;
-  const _ArtifactFrame({required this.item});
+  final double topInset; // chừa chỗ cho thanh tiêu đề nổi phía trên ảnh
+  const ArtifactFrame({super.key, required this.item, this.topInset = 64});
 
   @override
-  State<_ArtifactFrame> createState() => _ArtifactFrameState();
+  State<ArtifactFrame> createState() => _ArtifactFrameState();
 }
 
-class _ArtifactFrameState extends State<_ArtifactFrame> {
+class _ArtifactFrameState extends State<ArtifactFrame> {
   late bool _liked = Prefs.isLiked(widget.item.url);
   bool _burst = false; // tim lớn hiện thoáng qua khi chạm đúp
 
@@ -237,7 +240,7 @@ class _ArtifactFrameState extends State<_ArtifactFrame> {
             bottom: false,
             child: Padding(
               padding: EdgeInsets.fromLTRB(
-                  16, 64, 16, box.maxHeight * _sheetMin + 12),
+                  16, widget.topInset, 16, box.maxHeight * _sheetMin + 12),
               child: Center(
                 child: GestureDetector(
                   onDoubleTap: _doubleTapLike,
